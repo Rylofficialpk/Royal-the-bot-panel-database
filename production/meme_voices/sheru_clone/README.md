@@ -1,0 +1,1 @@
+ElevenLabs voice 'Sheru' id QT9dwEv8YWjOdoTGHZ9v, Instant clone (2026-11-28) from our own Google Flow AI clips (02-05 audio), noise removal on. Royal liked the Flow Sheru voice. sheru_clone_test.mp3 = eleven_v3 test line.
