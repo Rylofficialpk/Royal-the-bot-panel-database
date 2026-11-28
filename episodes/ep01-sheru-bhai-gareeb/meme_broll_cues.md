@@ -15,3 +15,7 @@
 | 9:10 | Closing | ChatGPT plan leak | "Lekin ye sala..." |
 | 9:40 | Verdict | trophy, confetti | "Pawri ho rahi hai" / applause |
 Meme lines in our characters' own voices (ElevenLabs, needs Royal OK). SFX from free licensed libraries.
+
+## Sheru Bhai signature line (Royal 2026-11-28)
+"Arban kharban tarban dollar!" — Sheru Bhai ki pehchaan wali line. Original viral audio copy NAHI; apni ElevenLabs voice (bhaari, rob wala sher) mein naya record + lion roar SFX + gold coin rain B-roll.
+Cues: 0:00 cold open (ameer Sheru, line + roar) -> 1:50 R2 same line but toot jaaye: "Arban kharban... sau rupaye?" + "Moye moye" -> 4:40 R5 AI plan ke baad Sheru: "Arban kharban tarban dollar wapas!" -> 9:40 verdict ke end par echo.
