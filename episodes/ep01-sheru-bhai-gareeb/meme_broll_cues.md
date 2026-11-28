@@ -6,7 +6,7 @@
 | 0:50 | R1 Sheru Bhai kaun | Sheru Bhai lion art, YouTube search screen | Claude "pakka nahi pata" -> "Aayein?"; Leak #1 -> siren + "Kuch to gadbad hai" |
 | 1:50 | R2 paisa gayab | khali wallet, paise udte | "Arey baap re!" |
 | 2:50 | R3 sabzi mandi | mandi, tamatar, dhaniya | "Tamatar darr jayenge" -> laugh track; "Baat to sahi hai" |
-| 3:50 | R4 naukri | office, CV, rejection stamp | "Moye moye" |
+| 3:50 | R4 naukri | office, CV, rejection stamp | sad trombone SFX |
 | 4:40 | R5 wapas ameer plan | stock chart up, trillion text | "Asambhav!" |
 | 5:40 | R6 serious beat | soft slow zoom, sunset jungle | no meme (soft music) |
 | 6:30 | Rapid fire | ticking clock, fast cuts | buzzer/ding SFX, "Chin tapak dam dam" at end |
@@ -18,4 +18,4 @@ Meme lines in our characters' own voices (ElevenLabs, needs Royal OK). SFX from 
 
 ## Sheru Bhai signature line (Royal 2026-11-28)
 "Arban kharban tarban dollar!" — Sheru Bhai ki pehchaan wali line. Original viral audio copy NAHI; apni ElevenLabs voice (bhaari, rob wala sher) mein naya record + lion roar SFX + gold coin rain B-roll.
-Cues: 0:00 cold open (ameer Sheru, line + roar) -> 1:50 R2 same line but toot jaaye: "Arban kharban... sau rupaye?" + "Moye moye" -> 4:40 R5 AI plan ke baad Sheru: "Arban kharban tarban dollar wapas!" -> 9:40 verdict ke end par echo.
+Cues: 0:00 cold open (ameer Sheru, line + roar) -> 1:50 R2 same line but toot jaaye: "Arban kharban... sau rupaye?" + sad trombone SFX -> 4:40 R5 AI plan ke baad Sheru: "Arban kharban tarban dollar wapas!" -> 9:40 verdict ke end par echo.

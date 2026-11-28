@@ -22,7 +22,7 @@
 | "Ruko zara" | chat leak se pehle dramatic pause |
 | "Bhaag ___ bhaag" | AI sawal se bhaage / "pakka nahi pata" |
 | "Chin tapak dam dam" | chaotic funny moment |
-| "Moye moye" | fail / sad moment |
+| ~~"Moye moye"~~ REMOVED (song copyright, Royal 2026-11-28) | — |
 | "Emotional damage" | roast land hone par |
 | "Bachcha hai tu mera" (Dhurandhar trend) | jab ek AI doosre ko chhota bataye |
 | Pakistani: "Pawri ho rahi hai", "Bohat hard!" | celebration / zabardast jawab |
