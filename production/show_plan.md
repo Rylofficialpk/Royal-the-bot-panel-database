@@ -32,3 +32,10 @@
 
 ## Video style (decided 2026-11-28)
 Same as Royal Summi: still image frames (studio shots + character close-ups with the right expression per line) + ElevenLabs voices + ffmpeg zoom/pan edit and captions. No AI video generation. Cost is voice only (Hindi on eleven_v4 ≈ 0.40 credits per character, ≈ 3,200 credits per 10-minute episode).
+
+## YouTube channel (set up 2026-11-28)
+- Channel: The Bot Panel, handle @TheBotPanel (was @4droyal "Royal 4D Frame FX"), Google account royalframefx@gmail.com, channel ID UCcVE4PVQMM2zmA0GT2K-t0w. No videos yet.
+- Profile picture, banner, video watermark (custom start 0:30, so hooks must end within 30 s).
+- Description: Roman Hindi/Urdu original (production/channel_description.txt) + English translation (production/channel_description_en.txt). Original language Hindi.
+- Keywords: The Bot Panel, AI debate, AI vs AI, ChatGPT vs Gemini, ChatGPT Hindi, AI roast, AI interview, AI podcast Hindi, AI comedy, Claude AI, Grok AI, DeepSeek, Gemini AI, artificial intelligence Hindi, AI funny.
+- Features: standard enabled; intermediate and advanced eligible. Country of residence currently United States (to review).
