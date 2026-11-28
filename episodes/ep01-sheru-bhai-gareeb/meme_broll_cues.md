@@ -36,5 +36,5 @@ Server can't download YouTube (403) -> Royal sends clip files.
 | 7:20 | Roast | TB 1:01 "Gajab beizzati hai yaar" |
 | 8:00 | Leaks | SY 0:24 "Arrey jhoot bol raha hai", SY 2:16 "Ab tu sach bol de", SY 2:53 "Dekha aa gayi apni aukat pe" |
 | 9:10 | Closing | TB 2:24 "Lekin ek second" |
-| 9:40 | Verdict / end | SY 3:22 "Shabash beta", TB 1:40 "Khatam, bye bye tata goodbye" |
+| 9:40 | Verdict / end | SY "Shabash beta" + El Risitas laugh (10_end_laugh_risitas; Khatam bye-bye removed: political) |
 Skip: Faisal (Gangs of Wasseypur, big film), political clips (Modi saheb, rajneeti), Moye moye.
