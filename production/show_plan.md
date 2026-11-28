@@ -29,3 +29,6 @@
 - First topic
 - Thumbnail template in the maroon/gold theme
 - Video tool
+
+## Video style (decided 2026-11-28)
+Same as Royal Summi: still image frames (studio shots + character close-ups with the right expression per line) + ElevenLabs voices + ffmpeg zoom/pan edit and captions. No AI video generation. Cost is voice only (Hindi on eleven_v4 ≈ 0.40 credits per character, ≈ 3,200 credits per 10-minute episode).
