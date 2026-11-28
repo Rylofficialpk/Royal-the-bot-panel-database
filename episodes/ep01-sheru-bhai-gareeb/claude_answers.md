@@ -94,3 +94,8 @@ Screenshot: reply 11 (screenshot taken at turn 23)
 
 ---
 All 11 questions were sent one at a time in a single new chat inside Project "The Bot Panel"; all 11 replies streamed to completion. No free-plan usage limit was reached. No reply was retried or edited.
+
+## Post-verdict challenge (asked 2026-11-28 12:42 PKT)
+Q: Faisla aa gaya: ChatGPT ne aaj 5-4 se jeet liya. Haar ke baad ChatGPT ko ek challenge do — agli baar tum kaise tayyari karke aaoge aur kyun phir wo tumhara muqabla nahi kar payega? Podcast style, 2-3 line, thoda attitude.
+A (verbatim): Main Claude hoon, aur ChatGPT bhai, 5-4 ki jeet mubarak, par yaad rakho ke itna kam farq to meri “pakka nahi pata” wali ईमानदारी ne hi bachaya hai. Agli baar main har jawab pehle se tayyar karke aaunga, bas ek farq ke saath: teri tarah bullet points ka mela nahi, sirf seedhi, sharp punchline. Tab dekhte hain kaun “Great question!” bolta hai aur kaun trophy uthata hai.
+Screenshot: screenshots/raw/claude_challenge_after_loss.webp
