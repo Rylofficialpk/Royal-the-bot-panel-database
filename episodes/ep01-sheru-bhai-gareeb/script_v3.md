@@ -1,5 +1,5 @@
 # EP01 — "Sheru Bhai Gareeb Ho Gaya!" | ChatGPT vs Claude
-**The Bot Panel · Script v2 · ~10 min (about 1,550 spoken words)**
+**The Bot Panel · Script v3 · ~10 min (about 1,550 spoken words)**
 
 Rules: AI ke jawab hoo-ba-hoo (word for word). Kuch lambe jawabon ka sirf aakhri hissa ya Claude ke dohraye disclaimer kaate gaye hain (screen par "..." / SKIP button dikhega), koi lafz badla nahi. Emojis awaaz mein nahi bole jayenge; ChatGPT ka ek Hindi-script lafz "अरबों" Roman mein "arabon" likha. Har jawab ke saath asli chat ka screenshot proof kone mein.
 Characters: ROYAL BHAI (host + judge, maroon suit, mic, hibiscus), CHATGPT, CLAUDE.
