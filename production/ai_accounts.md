@@ -1,6 +1,6 @@
 # AI guest accounts (set up 2026-11-28)
 
-All on email royalframefx@gmail.com, name Muhammad Hamza, free plans. Passwords are only in Royal's Hark vault (never here).
+All on email royalframefx@gmail.com, name Muhammad Hamza, free plans. Passwords are only in Royal's password vault (never here).
 
 | AI | Login type | Where the master prompt lives |
 |---|---|---|

@@ -3,7 +3,7 @@
 ## Format
 - Long videos (main earner) + Shorts cut from each episode.
 - Host asks the same real questions to each AI in its real app; answers kept word for word with screenshots as proof.
-- Answers turned into a Hindi debate script with commentary; Royal judges and gives the verdict (FAISLA).
+- Answers turned into a Hindi debate script with commentary; Royal Bhai (host) judges and gives the verdict (FAISLA).
 - End: next-episode suspense + subscribe.
 
 ## Why it can work
@@ -21,7 +21,7 @@
 3. "Agar AI ek din insaan ban jaye?" (funny + thoughtful)
 
 ## Accounts (no passwords stored here)
-- Interview ChatGPT account: royalframefx@gmail.com (free plan, created 2026-11-27). Password is in Royal's Hark vault.
+- Interview ChatGPT account: royalframefx@gmail.com (free plan, created 2026-11-27). Password is in Royal's password vault.
 - YouTube channel Google account: not decided yet.
 
 ## Open decisions

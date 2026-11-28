@@ -4,13 +4,13 @@
 
 | Character | Look | Name shown |
 |---|---|---|
-| Host (Hark) | Stylish South Asian man, red-maroon suit with gold trim, dark bow tie, pink hibiscus on lapel, vintage silver microphone, short beard | No name tag, the hibiscus is his mark |
+| Host + Judge: Royal Bhai | Stylish South Asian man, red-maroon suit with gold trim, dark bow tie, pink hibiscus on lapel, vintage silver microphone, short beard | No name tag, the hibiscus is his mark |
 | ChatGPT | Calm, polished young man, white/grey smart outfit | Lanyard ID card "CHATGPT" |
 | Claude | Thoughtful bearded man, terracotta orange sweater | ID card "CLAUDE" |
 | Gemini | Graceful young woman, modest long-sleeved long blue dress, hair tied back | ID card "GEMINI" |
 | Grok | Cheeky rebel, black/silver leather jacket, smirk | ID card "GROK" |
 | DeepSeek | Serious studious young East Asian man, glasses, navy | ID card "DEEPSEEK" |
-| Judge | Royal (voice + red FAISLA verdict stamp) | — |
+| (no separate judge) | Royal Bhai gives the FAISLA himself | — |
 
 Rules: no copies of OpenAI/Anthropic/Google logos in avatar, banner or channel name (trademark risk). Names as text on ID cards are fine. Small model logos only inside videos/thumbnails for identification, if ever used.
 
