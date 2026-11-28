@@ -34,3 +34,9 @@
 - Free stock (Pexels/Pixabay): paise udna, khali wallet, sabzi mandi, calculator, stock chart girna, chai.
 - Screen B-roll: hamari asli chat screenshots (chat_only), YouTube search screen.
 - Text pop-ups: meme text big yellow/gold font, shake + zoom.
+
+## SFX, VFX, music (Royal 2026-11-28)
+- **Music** (YouTube Audio Library / Pixabay, licence check): upbeat desi-funk theme for intro/rounds, tense drum loop for face-off, ticking beat for rapid fire, soft piano for serious round, victory brass for verdict. Background 15-20% volume, ducks under voices.
+- **SFX**: lion roar, coin rain/cash register, whoosh on cuts, ding/buzzer (score), siren (chat leak), record scratch, vine boom, crickets (awkward), laugh track, applause, phone notification, typing sound for chats, stamp thud.
+- **VFX (ffmpeg/our editor)**: zoom punch-in on punchline, camera shake on roast, red "CHAT LEAK" stamp slam, gold confetti/coin rain overlay, glitch transition between AIs, scoreboard slide-in, emoji/meme text pop with bounce, vignette + slow-mo for serious beat, split-screen face-off.
+- Overlays (confetti, glitch, coin rain) = free licensed packs or our own generated PNG sequences.
