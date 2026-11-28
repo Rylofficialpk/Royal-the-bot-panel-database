@@ -1,0 +1,8659 @@
+{
+"total": 848.0956770000001,
+"hook": 29.866667,
+"shots": [
+{
+"a": 29.866667,
+"b": 37.266667000000005,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/studio_wide_3_seated.png",
+"mode": "out"
+},
+{
+"a": 37.266667000000005,
+"b": 43.98421820000001,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_talk.png",
+"mode": "in"
+},
+{
+"a": 43.98421820000001,
+"b": 45.284218200000005,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/claude_laugh.png",
+"mode": "punch"
+},
+{
+"a": 45.284218200000005,
+"b": 50.625851000000004,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_talk.png",
+"mode": "in"
+},
+{
+"a": 50.625851000000004,
+"b": 53.46197300000001,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_talk.png",
+"mode": "in"
+},
+{
+"a": 50.875851000000004,
+"b": 53.46197300000001,
+"kind": "img",
+"src": "/workspace/work/rtbp/production/graphics/ep01_panels/p11_mehmaan.png",
+"mode": "in",
+"top": true
+},
+{
+"a": 53.46197300000001,
+"b": 57.2963401,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_talk.png",
+"mode": "in"
+},
+{
+"a": 57.2963401,
+"b": 58.5963401,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/studio_wide_3_seated.png",
+"mode": "punch"
+},
+{
+"a": 58.5963401,
+"b": 60.188095000000004,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_talk.png",
+"mode": "in"
+},
+{
+"a": 60.188095000000004,
+"b": 65.83421700000001,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_talk.png",
+"mode": "in"
+},
+{
+"a": 63.003849900000006,
+"b": 65.83421700000001,
+"kind": "vid",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/broll/04_sheru_throne_celebration.mp4",
+"off": 0,
+"fit": "cover",
+"top": true
+},
+{
+"a": 66.03421700000001,
+"b": 74.54188400000001,
+"kind": "clip",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/meme_clips/16x9/20_sheru_song_studio.mp4",
+"off": 0.453878
+},
+{
+"a": 65.83421700000001,
+"b": 66.03421700000001,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/studio_wide_3_seated.png",
+"mode": "in"
+},
+{
+"a": 74.54188400000001,
+"b": 83.55617,
+"kind": "vid",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/broll/01_sheru_rich_throne.mp4",
+"off": 0,
+"fit": "cover"
+},
+{
+"a": 83.55617,
+"b": 88.20200659999999,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_laugh.png",
+"mode": "in"
+},
+{
+"a": 88.20200659999999,
+"b": 89.50200659999999,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/chatgpt_laugh.png",
+"mode": "punch"
+},
+{
+"a": 89.50200659999999,
+"b": 91.716782,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_laugh.png",
+"mode": "in"
+},
+{
+"a": 92.01678199999999,
+"b": 92.956803,
+"kind": "clip",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/meme_clips/16x9/02_kya_haal_hai.mp4",
+"off": 1.263646
+},
+{
+"a": 91.716782,
+"b": 92.01678199999999,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/studio_wide_3_seated.png",
+"mode": "in"
+},
+{
+"a": 92.956803,
+"b": 98.43594569999999,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_talk.png",
+"mode": "in"
+},
+{
+"a": 98.43594569999999,
+"b": 99.73594569999999,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/claude_laugh.png",
+"mode": "punch"
+},
+{
+"a": 99.73594569999999,
+"b": 102.63251699999999,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_talk.png",
+"mode": "in"
+},
+{
+"a": 102.63251699999999,
+"b": 104.98251699999999,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/studio_wide_3_seated.png",
+"mode": "out"
+},
+{
+"a": 104.98251699999999,
+"b": 107.86659899999998,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_talk.png",
+"mode": "in"
+},
+{
+"a": 103.58251699999998,
+"b": 105.72455799999997,
+"kind": "vid",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/broll/01_sheru_rich_throne.mp4",
+"off": 0.5,
+"fit": "cover",
+"top": true
+},
+{
+"a": 107.86659899999998,
+"b": 123.07578299999999,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/chatgpt_laugh.png",
+"mode": "in"
+},
+{
+"a": 111.26843579999998,
+"b": 114.95823179999998,
+"kind": "vid",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/broll/01_sheru_rich_throne.mp4",
+"off": 3,
+"fit": "cover",
+"top": true
+},
+{
+"a": 116.43415019999999,
+"b": 120.12394619999999,
+"kind": "vid",
+"src": "/workspace/work/rtbp/production/broll_stock/01_gold_coins.mp4",
+"off": 2,
+"fit": "cover",
+"top": true
+},
+{
+"a": 123.07578299999999,
+"b": 127.81659899999998,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_laugh.png",
+"mode": "in"
+},
+{
+"a": 127.81659899999998,
+"b": 148.459252,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/claude_laugh.png",
+"mode": "in"
+},
+{
+"a": 133.31476225,
+"b": 137.35329285,
+"kind": "vid",
+"src": "/workspace/work/rtbp/production/broll_stock/15_lion_closeup.mp4",
+"off": 5,
+"fit": "cover",
+"top": true
+},
+{
+"a": 140.3821908,
+"b": 145.43035405,
+"kind": "vid",
+"src": "/workspace/work/rtbp/production/broll_stock/05_calculator_coins.mp4",
+"off": 1,
+"fit": "cover",
+"top": true
+},
+{
+"a": 148.759252,
+"b": 150.162315,
+"kind": "clip",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/meme_clips/16x9/03_ye_kya_bola_tune.mp4",
+"off": 0.396313
+},
+{
+"a": 148.459252,
+"b": 148.759252,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/studio_wide_3_seated.png",
+"mode": "in"
+},
+{
+"a": 150.162315,
+"b": 158.6264784,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_laugh.png",
+"mode": "in"
+},
+{
+"a": 158.6264784,
+"b": 159.9264784,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/studio_wide_3_seated.png",
+"mode": "punch"
+},
+{
+"a": 159.9264784,
+"b": 163.751703,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_laugh.png",
+"mode": "in"
+},
+{
+"a": 163.751703,
+"b": 169.135785,
+"kind": "vid",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/broll/02_sheru_fortunes_omni_360p.mp4",
+"off": 0,
+"fit": "cover"
+},
+{
+"a": 164.851703,
+"b": 169.135785,
+"kind": "img",
+"src": "/workspace/work/rtbp/production/graphics/ep01_panels/p12_search_se_bada.png",
+"mode": "in",
+"top": true
+},
+{
+"a": 169.135785,
+"b": 172.585785,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/studio_wide_3_seated.png",
+"mode": "out"
+},
+{
+"a": 172.585785,
+"b": 178.656805,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_talk.png",
+"mode": "in"
+},
+{
+"a": 173.427091,
+"b": 175.8178174,
+"kind": "img",
+"src": "/workspace/work/rtbp/production/graphics/ep01_panels/p2_zero_balance.png",
+"mode": "in",
+"top": true
+},
+{
+"a": 175.8178174,
+"b": 178.656805,
+"kind": "vid",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/broll/03_sheru_calculator_zero.mp4",
+"off": 0,
+"fit": "cover",
+"top": true
+},
+{
+"a": 178.656805,
+"b": 195.53782499999997,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/chatgpt_laugh.png",
+"mode": "in"
+},
+{
+"a": 183.21455999999998,
+"b": 187.32231499999997,
+"kind": "img",
+"src": "/workspace/work/rtbp/production/graphics/ep01_panels/p13_white_mouse.png",
+"mode": "in",
+"top": true
+},
+{
+"a": 189.29403739999998,
+"b": 193.89472299999997,
+"kind": "vid",
+"src": "/workspace/work/rtbp/production/broll_stock/06_phone_notification.mp4",
+"off": 3,
+"fit": "cover",
+"top": true
+},
+{
+"a": 195.73782499999996,
+"b": 198.70678299999994,
+"kind": "clip",
+"src": "/workspace/work/rtbp/production/meme_library/16x9/MW_meow_cat_laughing.mp4",
+"off": 0.230729
+},
+{
+"a": 195.53782499999997,
+"b": 195.73782499999996,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/studio_wide_3_seated.png",
+"mode": "in"
+},
+{
+"a": 198.70678299999994,
+"b": 204.25739499999995,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_laugh.png",
+"mode": "in"
+},
+{
+"a": 199.00678299999996,
+"b": 204.25739499999995,
+"kind": "img",
+"src": "/workspace/work/rtbp/production/graphics/ep01_panels/p13_white_mouse.png",
+"mode": "in",
+"top": true
+},
+{
+"a": 204.25739499999995,
+"b": 223.60351699999993,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/claude_skeptical.png",
+"mode": "in"
+},
+{
+"a": 206.55470109999993,
+"b": 211.93853769999993,
+"kind": "vid",
+"src": "/workspace/work/rtbp/production/broll_stock/07_phone_scrolling.mp4",
+"off": 2,
+"fit": "cover",
+"top": true
+},
+{
+"a": 223.90351699999994,
+"b": 224.98343399999993,
+"kind": "clip",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/meme_clips/16x9/05_baat_to_sahi_hai.mp4",
+"off": 0.379562
+},
+{
+"a": 223.60351699999993,
+"b": 223.90351699999994,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/studio_wide_3_seated.png",
+"mode": "in"
+},
+{
+"a": 224.98343399999993,
+"b": 228.73159739999994,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_laugh.png",
+"mode": "in"
+},
+{
+"a": 228.73159739999994,
+"b": 230.03159739999995,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/chatgpt_laugh.png",
+"mode": "punch"
+},
+{
+"a": 230.03159739999995,
+"b": 231.55282199999994,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_laugh.png",
+"mode": "in"
+},
+{
+"a": 231.55282199999994,
+"b": 234.80282199999994,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/studio_wide_3_seated.png",
+"mode": "out"
+},
+{
+"a": 234.80282199999994,
+"b": 242.88527099999993,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_laugh.png",
+"mode": "in"
+},
+{
+"a": 236.24755669999993,
+"b": 239.56641384999992,
+"kind": "img",
+"src": "/workspace/work/rtbp/production/graphics/ep01_panels/p3_mandi.png",
+"mode": "in",
+"top": true
+},
+{
+"a": 239.56641384999992,
+"b": 242.88527099999993,
+"kind": "vid",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/broll/02_sheru_fortunes_omni_360p.mp4",
+"off": 5.0,
+"fit": "cover",
+"top": true
+},
+{
+"a": 242.88527099999993,
+"b": 263.0577199999999,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/chatgpt_smug.png",
+"mode": "in"
+},
+{
+"a": 244.32139344999993,
+"b": 251.22425059999992,
+"kind": "vid",
+"src": "/workspace/work/rtbp/production/broll_stock/09_vegetable_market.mp4",
+"off": 1,
+"fit": "cover",
+"top": true
+},
+{
+"a": 254.18261794999992,
+"b": 260.0993526499999,
+"kind": "img",
+"src": "/workspace/work/rtbp/production/graphics/ep01_panels/p3_mandi.png",
+"mode": "in",
+"top": true
+},
+{
+"a": 263.3577199999999,
+"b": 266.1665739999999,
+"kind": "clip",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/meme_clips/16x9/11_dar_sau_rupiya_dega.mp4",
+"off": 0.0
+},
+{
+"a": 263.0577199999999,
+"b": 263.3577199999999,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/studio_wide_3_seated.png",
+"mode": "in"
+},
+{
+"a": 266.1665739999999,
+"b": 269.5268190999999,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_laugh.png",
+"mode": "in"
+},
+{
+"a": 269.5268190999999,
+"b": 270.8268190999999,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/claude_laugh.png",
+"mode": "punch"
+},
+{
+"a": 270.8268190999999,
+"b": 272.0306559999999,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_laugh.png",
+"mode": "in"
+},
+{
+"a": 272.0306559999999,
+"b": 298.3963699999999,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/claude_laugh.png",
+"mode": "in"
+},
+{
+"a": 275.0272273999999,
+"b": 284.1152272999999,
+"kind": "vid",
+"src": "/workspace/work/rtbp/production/broll_stock/10_tomatoes_veg_stall.mp4",
+"off": 0,
+"fit": "cover",
+"top": true
+},
+{
+"a": 298.6963699999999,
+"b": 301.4909739999999,
+"kind": "clip",
+"src": "/workspace/work/rtbp/production/meme_library/16x9/MW_meow_cat_laughing.mp4",
+"off": 3.4307290000000004
+},
+{
+"a": 298.3963699999999,
+"b": 298.6963699999999,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/studio_wide_3_seated.png",
+"mode": "in"
+},
+{
+"a": 301.4909739999999,
+"b": 305.98623924999987,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_laugh.png",
+"mode": "in"
+},
+{
+"a": 305.98623924999987,
+"b": 307.2862392499999,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/studio_wide_3_seated.png",
+"mode": "punch"
+},
+{
+"a": 307.2862392499999,
+"b": 309.41872899999987,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_laugh.png",
+"mode": "in"
+},
+{
+"a": 309.41872899999987,
+"b": 320.53627999999986,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_talk.png",
+"mode": "in"
+},
+{
+"a": 312.27636164999984,
+"b": 320.53627999999986,
+"kind": "img",
+"src": "/workspace/work/rtbp/production/graphics/ep01_panels/p14_team_kis_ki.png",
+"mode": "in",
+"top": true
+},
+{
+"a": 320.53627999999986,
+"b": 323.5862799999999,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/studio_wide_3_seated.png",
+"mode": "out"
+},
+{
+"a": 323.5862799999999,
+"b": 325.7389329999999,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_talk.png",
+"mode": "in"
+},
+{
+"a": 323.0744432499999,
+"b": 325.7389329999999,
+"kind": "vid",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/broll/02_sheru_fortunes_omni_360p.mp4",
+"off": 7.5,
+"fit": "cover",
+"top": true
+},
+{
+"a": 325.7389329999999,
+"b": 343.8999529999999,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/chatgpt_laugh.png",
+"mode": "in"
+},
+{
+"a": 328.8455859999999,
+"b": 334.1588919999999,
+"kind": "vid",
+"src": "/workspace/work/rtbp/production/broll_stock/08_auction_gavel.mp4",
+"off": 0,
+"fit": "cover",
+"top": true
+},
+{
+"a": 336.81554499999993,
+"b": 341.2432999999999,
+"kind": "img",
+"src": "/workspace/work/rtbp/production/graphics/ep01_panels/p3_mandi.png",
+"mode": "in",
+"top": true
+},
+{
+"a": 343.8999529999999,
+"b": 358.1426059999999,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/claude_skeptical.png",
+"mode": "in"
+},
+{
+"a": 349.8670141999999,
+"b": 354.6944427499999,
+"kind": "vid",
+"src": "/workspace/work/rtbp/production/broll_stock/13_job_interview.mp4",
+"off": 2,
+"fit": "cover",
+"top": true
+},
+{
+"a": 358.3426059999999,
+"b": 359.2600229999999,
+"kind": "clip",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/meme_clips/16x9/18_shocked_guy.mp4",
+"off": 0.0
+},
+{
+"a": 358.1426059999999,
+"b": 358.3426059999999,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/studio_wide_3_seated.png",
+"mode": "in"
+},
+{
+"a": 359.2600229999999,
+"b": 370.63063499999987,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_laugh.png",
+"mode": "in"
+},
+{
+"a": 360.2600229999999,
+"b": 365.96385959999986,
+"kind": "img",
+"src": "/workspace/work/rtbp/production/graphics/ep01_panels/p4_naukri.png",
+"mode": "in",
+"top": true
+},
+{
+"a": 370.9306349999999,
+"b": 372.65623899999986,
+"kind": "clip",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/meme_clips/16x9/09_lekin_ek_second.mp4",
+"off": 0.0369792
+},
+{
+"a": 370.63063499999987,
+"b": 370.9306349999999,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/studio_wide_3_seated.png",
+"mode": "in"
+},
+{
+"a": 372.65623899999986,
+"b": 375.90623899999986,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/studio_wide_3_seated.png",
+"mode": "out"
+},
+{
+"a": 375.90623899999986,
+"b": 379.9135859999999,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_talk.png",
+"mode": "in"
+},
+{
+"a": 374.5062389999999,
+"b": 377.20991249999986,
+"kind": "vid",
+"src": "/workspace/work/rtbp/production/broll_stock/18_mansion_aerial.mp4",
+"off": 2,
+"fit": "cover",
+"top": true
+},
+{
+"a": 377.20991249999986,
+"b": 379.9135859999999,
+"kind": "img",
+"src": "/workspace/work/rtbp/production/graphics/ep01_panels/p5_teen_step.png",
+"mode": "in",
+"top": true
+},
+{
+"a": 379.9135859999999,
+"b": 399.4329739999999,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/chatgpt_smug.png",
+"mode": "in"
+},
+{
+"a": 383.2239941999999,
+"b": 388.94481059999987,
+"kind": "vid",
+"src": "/workspace/work/rtbp/production/broll_stock/02_money_falling.mp4",
+"off": 1,
+"fit": "cover",
+"top": true
+},
+{
+"a": 391.80521879999986,
+"b": 395.6190963999999,
+"kind": "vid",
+"src": "/workspace/work/rtbp/production/broll_stock/17_luxury_car.mp4",
+"off": 2,
+"fit": "cover",
+"top": true
+},
+{
+"a": 399.7329739999999,
+"b": 401.6328489999999,
+"kind": "clip",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/meme_clips/16x9/17_paisa_hi_paisa_hoga.mp4",
+"off": 0.0
+},
+{
+"a": 399.4329739999999,
+"b": 399.7329739999999,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/studio_wide_3_seated.png",
+"mode": "in"
+},
+{
+"a": 401.6328489999999,
+"b": 405.6108898499999,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_talk.png",
+"mode": "in"
+},
+{
+"a": 405.6108898499999,
+"b": 406.91088984999993,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/chatgpt_laugh.png",
+"mode": "punch"
+},
+{
+"a": 406.91088984999993,
+"b": 408.6201959999999,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_talk.png",
+"mode": "in"
+},
+{
+"a": 408.6201959999999,
+"b": 432.3810119999999,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/claude_skeptical.png",
+"mode": "in"
+},
+{
+"a": 413.3743183999999,
+"b": 418.9645223999999,
+"kind": "vid",
+"src": "/workspace/work/rtbp/production/broll_stock/09_vegetable_market.mp4",
+"off": 6,
+"fit": "cover",
+"top": true
+},
+{
+"a": 424.5547263999999,
+"b": 430.1449303999999,
+"kind": "vid",
+"src": "/workspace/work/rtbp/production/broll_stock/02_money_falling.mp4",
+"off": 6,
+"fit": "cover",
+"top": true
+},
+{
+"a": 432.6810119999999,
+"b": 434.6987619999999,
+"kind": "clip",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/meme_clips/16x9/13_tumse_na_ho_payega.mp4",
+"off": 1.110875
+},
+{
+"a": 432.3810119999999,
+"b": 432.6810119999999,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/studio_wide_3_seated.png",
+"mode": "in"
+},
+{
+"a": 434.6987619999999,
+"b": 439.63941504999985,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_laugh.png",
+"mode": "in"
+},
+{
+"a": 439.63941504999985,
+"b": 440.93941504999987,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/claude_laugh.png",
+"mode": "punch"
+},
+{
+"a": 440.93941504999987,
+"b": 443.43631299999987,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_laugh.png",
+"mode": "in"
+},
+{
+"a": 443.43631299999987,
+"b": 446.7863129999999,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/studio_wide_3_seated.png",
+"mode": "out"
+},
+{
+"a": 446.7863129999999,
+"b": 448.57586419999996,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_verdict.png",
+"mode": "in"
+},
+{
+"a": 448.57586419999996,
+"b": 449.87586419999997,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/studio_wide_3_seated.png",
+"mode": "punch"
+},
+{
+"a": 449.87586419999997,
+"b": 451.18549699999994,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_verdict.png",
+"mode": "in"
+},
+{
+"a": 451.18549699999994,
+"b": 471.351211,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/chatgpt_talk.png",
+"mode": "in"
+},
+{
+"a": 456.6769255,
+"b": 461.568354,
+"kind": "vid",
+"src": "/workspace/work/rtbp/production/broll_stock/03_money_counting.mp4",
+"off": 0,
+"fit": "cover",
+"top": true
+},
+{
+"a": 465.48149679999995,
+"b": 469.3946396,
+"kind": "img",
+"src": "/workspace/work/rtbp/production/graphics/ep01_panels/p6_seekh.png",
+"mode": "in",
+"top": true
+},
+{
+"a": 471.351211,
+"b": 490.785497,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/claude_talk.png",
+"mode": "in"
+},
+{
+"a": 474.7763539,
+"b": 479.4849254,
+"kind": "vid",
+"src": "/workspace/work/rtbp/production/broll_stock/04_empty_wallet.mp4",
+"off": 1,
+"fit": "cover",
+"top": true
+},
+{
+"a": 484.1934969,
+"b": 488.9020684,
+"kind": "vid",
+"src": "/workspace/work/rtbp/production/broll_stock/11_chai_tea_pour.mp4",
+"off": 6,
+"fit": "cover",
+"top": true
+},
+{
+"a": 490.785497,
+"b": 496.039783,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_talk.png",
+"mode": "in"
+},
+{
+"a": 491.285497,
+"b": 496.039783,
+"kind": "vid",
+"src": "/workspace/work/rtbp/production/broll_stock/15_lion_closeup.mp4",
+"off": 2,
+"fit": "cover",
+"top": true
+},
+{
+"a": 496.039783,
+"b": 503.217334,
+"kind": "vid",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/broll/02_sheru_fortunes_omni_360p.mp4",
+"off": 1.1999999999999886,
+"fit": "cover"
+},
+{
+"a": 497.339783,
+"b": 503.217334,
+"kind": "img",
+"src": "/workspace/work/rtbp/production/graphics/ep01_panels/p6_seekh.png",
+"mode": "in",
+"top": true
+},
+{
+"a": 503.217334,
+"b": 506.31733399999996,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/studio_wide_3_seated.png",
+"mode": "out"
+},
+{
+"a": 506.31733399999996,
+"b": 507.92141599999997,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_talk.png",
+"mode": "in"
+},
+{
+"a": 504.917334,
+"b": 506.26917089999995,
+"kind": "img",
+"src": "/workspace/work/rtbp/production/graphics/ep01_panels/p7_rapid_fire.png",
+"mode": "in",
+"top": true
+},
+{
+"a": 506.26917089999995,
+"b": 507.92141599999997,
+"kind": "vid",
+"src": "/workspace/work/rtbp/production/broll_stock/20_ticking_clock.mp4",
+"off": 0,
+"fit": "cover",
+"top": true
+},
+{
+"a": 507.92141599999997,
+"b": 510.572436,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/chatgpt_talk.png",
+"mode": "in"
+},
+{
+"a": 508.221416,
+"b": 510.572436,
+"kind": "vid",
+"src": "/workspace/work/rtbp/production/broll_stock/01_gold_coins.mp4",
+"off": 5,
+"fit": "cover",
+"top": true
+},
+{
+"a": 510.572436,
+"b": 513.301824,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/claude_skeptical.png",
+"mode": "in"
+},
+{
+"a": 510.872436,
+"b": 513.301824,
+"kind": "vid",
+"src": "/workspace/work/rtbp/production/broll_stock/10_tomatoes_veg_stall.mp4",
+"off": 1,
+"fit": "cover",
+"top": true
+},
+{
+"a": 513.501824,
+"b": 516.1018240000001,
+"kind": "clip",
+"src": "/workspace/work/rtbp/production/meme_library/16x9/NC_00m04s_judges_laughing.mp4",
+"off": 0.0
+},
+{
+"a": 513.301824,
+"b": 513.501824,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/studio_wide_3_seated.png",
+"mode": "in"
+},
+{
+"a": 516.1018240000001,
+"b": 518.439375,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_talk.png",
+"mode": "in"
+},
+{
+"a": 518.439375,
+"b": 523.885497,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/chatgpt_talk.png",
+"mode": "in"
+},
+{
+"a": 518.739375,
+"b": 521.8270482,
+"kind": "img",
+"src": "/workspace/work/rtbp/production/graphics/ep01_panels/p2_zero_balance.png",
+"mode": "in",
+"top": true
+},
+{
+"a": 523.885497,
+"b": 529.671211,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/claude_laugh.png",
+"mode": "in"
+},
+{
+"a": 526.3797826,
+"b": 529.671211,
+"kind": "vid",
+"src": "/workspace/work/rtbp/production/broll_stock/09_vegetable_market.mp4",
+"off": 9,
+"fit": "cover",
+"top": true
+},
+{
+"a": 529.671211,
+"b": 532.165497,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_talk.png",
+"mode": "in"
+},
+{
+"a": 532.165497,
+"b": 537.6116189999999,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/chatgpt_smug.png",
+"mode": "in"
+},
+{
+"a": 533.4947213999999,
+"b": 536.0677823999999,
+"kind": "vid",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/broll/04_sheru_throne_celebration.mp4",
+"off": 1,
+"fit": "cover",
+"top": true
+},
+{
+"a": 537.6116189999999,
+"b": 545.1475369999998,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/claude_skeptical.png",
+"mode": "in"
+},
+{
+"a": 540.8059861999999,
+"b": 545.1475369999998,
+"kind": "img",
+"src": "/workspace/work/rtbp/production/graphics/ep01_panels/p2_zero_balance.png",
+"mode": "in",
+"top": true
+},
+{
+"a": 545.1475369999998,
+"b": 549.5957003999998,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_laugh.png",
+"mode": "in"
+},
+{
+"a": 549.5957003999998,
+"b": 550.8957003999998,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/chatgpt_laugh.png",
+"mode": "punch"
+},
+{
+"a": 550.8957003999998,
+"b": 552.4169249999999,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_laugh.png",
+"mode": "in"
+},
+{
+"a": 552.4169249999999,
+"b": 555.6669249999999,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/studio_wide_3_seated.png",
+"mode": "out"
+},
+{
+"a": 555.6669249999999,
+"b": 558.1173737999999,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_talk.png",
+"mode": "in"
+},
+{
+"a": 558.1173737999999,
+"b": 559.4173737999998,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/claude_laugh.png",
+"mode": "punch"
+},
+{
+"a": 559.4173737999998,
+"b": 561.2677409999999,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_talk.png",
+"mode": "in"
+},
+{
+"a": 561.2677409999999,
+"b": 579.3503939999999,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/chatgpt_laugh.png",
+"mode": "in"
+},
+{
+"a": 567.0075368999999,
+"b": 571.4157001499999,
+"kind": "vid",
+"src": "/workspace/work/rtbp/production/broll_stock/04_empty_wallet.mp4",
+"off": 4,
+"fit": "cover",
+"top": true
+},
+{
+"a": 574.0605980999999,
+"b": 578.4687613499999,
+"kind": "vid",
+"src": "/workspace/work/rtbp/production/broll_stock/05_calculator_coins.mp4",
+"off": 6,
+"fit": "cover",
+"top": true
+},
+{
+"a": 579.6503939999999,
+"b": 584.7557069999999,
+"kind": "clip",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/meme_clips/16x9/07_kya_baat_hai_sir.mp4",
+"off": 0.0223125
+},
+{
+"a": 579.3503939999999,
+"b": 579.6503939999999,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/studio_wide_3_seated.png",
+"mode": "in"
+},
+{
+"a": 584.7557069999999,
+"b": 599.4663189999999,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/claude_skeptical.png",
+"mode": "in"
+},
+{
+"a": 587.3872987999999,
+"b": 591.6504823999999,
+"kind": "vid",
+"src": "/workspace/work/rtbp/production/broll_stock/07_phone_scrolling.mp4",
+"off": 8,
+"fit": "cover",
+"top": true
+},
+{
+"a": 599.7663189999998,
+"b": 601.9576939999998,
+"kind": "clip",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/meme_clips/16x9/08_gajab_beizzati.mp4",
+"off": 0.0668333
+},
+{
+"a": 599.4663189999999,
+"b": 599.7663189999998,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/studio_wide_3_seated.png",
+"mode": "in"
+},
+{
+"a": 601.9576939999998,
+"b": 605.5765512999998,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_laugh.png",
+"mode": "in"
+},
+{
+"a": 605.5765512999998,
+"b": 606.8765512999997,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/studio_wide_3_seated.png",
+"mode": "punch"
+},
+{
+"a": 606.8765512999997,
+"b": 608.2919799999997,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_laugh.png",
+"mode": "in"
+},
+{
+"a": 608.2919799999997,
+"b": 612.7176939999997,
+"kind": "vid",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/broll/03_sheru_calculator_zero.mp4",
+"off": 0,
+"fit": "cover"
+},
+{
+"a": 609.7919799999997,
+"b": 612.7176939999997,
+"kind": "img",
+"src": "/workspace/work/rtbp/production/graphics/ep01_panels/p15_calculator_bhi.png",
+"mode": "in",
+"top": true
+},
+{
+"a": 612.7176939999997,
+"b": 617.0676939999997,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/studio_wide_3_seated.png",
+"mode": "out"
+},
+{
+"a": 617.0676939999997,
+"b": 623.4783059999997,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_talk.png",
+"mode": "in"
+},
+{
+"a": 619.1824693999997,
+"b": 623.4783059999997,
+"kind": "img",
+"src": "/workspace/work/rtbp/production/graphics/ep01_panels/p8_face_off.png",
+"mode": "in",
+"top": true
+},
+{
+"a": 623.4783059999997,
+"b": 639.7323879999998,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/chatgpt_laugh.png",
+"mode": "in"
+},
+{
+"a": 627.8793264999998,
+"b": 631.8303469999998,
+"kind": "vid",
+"src": "/workspace/work/rtbp/production/broll_stock/11_chai_tea_pour.mp4",
+"off": 2,
+"fit": "cover",
+"top": true
+},
+{
+"a": 639.7323879999998,
+"b": 646.8057349499999,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/claude_skeptical.png",
+"mode": "in"
+},
+{
+"a": 646.8057349499999,
+"b": 648.1057349499998,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/chatgpt_laugh.png",
+"mode": "punch"
+},
+{
+"a": 648.1057349499998,
+"b": 652.2248369999999,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/claude_skeptical.png",
+"mode": "in"
+},
+{
+"a": 652.5248369999998,
+"b": 653.9365659999999,
+"kind": "clip",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/meme_clips/16x9/14_ab_tu_sach_bol_de.mp4",
+"off": 0.0
+},
+{
+"a": 652.2248369999999,
+"b": 652.5248369999998,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/studio_wide_3_seated.png",
+"mode": "in"
+},
+{
+"a": 653.9365659999999,
+"b": 662.3559129499998,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_laugh.png",
+"mode": "in"
+},
+{
+"a": 662.3559129499998,
+"b": 663.6559129499998,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/claude_laugh.png",
+"mode": "punch"
+},
+{
+"a": 663.6559129499998,
+"b": 667.1990149999998,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_laugh.png",
+"mode": "in"
+},
+{
+"a": 667.1990149999998,
+"b": 675.3551369999999,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/claude_skeptical.png",
+"mode": "in"
+},
+{
+"a": 669.9608515999998,
+"b": 674.1992186999998,
+"kind": "vid",
+"src": "/workspace/work/rtbp/production/broll_stock/14_paperwork_files.mp4",
+"off": 2,
+"fit": "cover",
+"top": true
+},
+{
+"a": 675.3551369999999,
+"b": 681.9935041,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_laugh.png",
+"mode": "in"
+},
+{
+"a": 681.9935041,
+"b": 683.2935041,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/studio_wide_3_seated.png",
+"mode": "punch"
+},
+{
+"a": 683.2935041,
+"b": 685.461259,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_laugh.png",
+"mode": "in"
+},
+{
+"a": 685.761259,
+"b": 689.603447,
+"kind": "clip",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/meme_clips/16x9/06_bahut_tez_ho_rahe_ho.mp4",
+"off": 0.120271
+},
+{
+"a": 685.461259,
+"b": 685.761259,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/studio_wide_3_seated.png",
+"mode": "in"
+},
+{
+"a": 689.603447,
+"b": 701.945896,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/chatgpt_laugh.png",
+"mode": "in"
+},
+{
+"a": 697.36976538,
+"b": 699.5374062,
+"kind": "vid",
+"src": "/workspace/work/rtbp/production/broll_stock/14_paperwork_files.mp4",
+"off": 0,
+"fit": "cover",
+"top": true
+},
+{
+"a": 701.945896,
+"b": 705.5958959999999,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/studio_wide_3_seated.png",
+"mode": "out"
+},
+{
+"a": 705.5958959999999,
+"b": 709.1852839999999,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_verdict.png",
+"mode": "in"
+},
+{
+"a": 705.6927123999999,
+"b": 709.1852839999999,
+"kind": "img",
+"src": "/workspace/work/rtbp/production/graphics/ep01_panels/p16_ek_line_mein.png",
+"mode": "in",
+"top": true
+},
+{
+"a": 709.1852839999999,
+"b": 721.912835,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/chatgpt_laugh.png",
+"mode": "in"
+},
+{
+"a": 716.38793705,
+"b": 720.6850799,
+"kind": "vid",
+"src": "/workspace/work/rtbp/production/broll_stock/21_trophy_winner.mp4",
+"off": 0,
+"fit": "cover",
+"top": true
+},
+{
+"a": 721.912835,
+"b": 726.9730801,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_laugh.png",
+"mode": "in"
+},
+{
+"a": 726.9730801,
+"b": 728.2730800999999,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/chatgpt_laugh.png",
+"mode": "punch"
+},
+{
+"a": 728.2730800999999,
+"b": 729.476917,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_laugh.png",
+"mode": "in"
+},
+{
+"a": 729.7769169999999,
+"b": 732.4302089999999,
+"kind": "clip",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/meme_clips/16x9/12_arrey_jhoot_bol_raha_hai.mp4",
+"off": 0.0
+},
+{
+"a": 729.476917,
+"b": 729.7769169999999,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/studio_wide_3_seated.png",
+"mode": "in"
+},
+{
+"a": 732.4302089999999,
+"b": 750.5912289999999,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/claude_skeptical.png",
+"mode": "in"
+},
+{
+"a": 742.6212699999999,
+"b": 747.9345759999999,
+"kind": "vid",
+"src": "/workspace/work/rtbp/production/broll_stock/14_paperwork_files.mp4",
+"off": 5,
+"fit": "cover",
+"top": true
+},
+{
+"a": 750.5912289999999,
+"b": 756.0912289999999,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/studio_wide_3_seated.png",
+"mode": "out"
+},
+{
+"a": 756.0912289999999,
+"b": 766.0022489999999,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_verdict.png",
+"mode": "in"
+},
+{
+"a": 763.1744939999999,
+"b": 766.0022489999999,
+"kind": "vid",
+"src": "/workspace/work/rtbp/production/broll_stock/19_audience_applause.mp4",
+"off": 0,
+"fit": "cover",
+"top": true
+},
+{
+"a": 766.0022489999999,
+"b": 793.4112289999999,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/claude_talk.png",
+"mode": "in"
+},
+{
+"a": 783.087637,
+"b": 792.12078,
+"kind": "img",
+"src": "/workspace/work/rtbp/production/graphics/ep01_panels/p8_face_off.png",
+"mode": "in",
+"top": true
+},
+{
+"a": 793.4112289999999,
+"b": 800.357351,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_shock.png",
+"mode": "in"
+},
+{
+"a": 796.2404534,
+"b": 800.357351,
+"kind": "img",
+"src": "/workspace/work/rtbp/production/graphics/ep01_panels/p17_rematch.png",
+"mode": "in",
+"top": true
+},
+{
+"a": 800.357351,
+"b": 804.996535,
+"kind": "vid",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/broll/02_sheru_fortunes_omni_360p.mp4",
+"off": 1.1000000000000227,
+"fit": "cover"
+},
+{
+"a": 801.757351,
+"b": 804.996535,
+"kind": "img",
+"src": "/workspace/work/rtbp/production/graphics/ep01_panels/p18_mera_kya.png",
+"mode": "in",
+"top": true
+},
+{
+"a": 805.196535,
+"b": 807.934348,
+"kind": "clip",
+"src": "/workspace/work/rtbp/production/meme_library/16x9/CT_chin_tapak_dam_dam.mp4",
+"off": 0.261104
+},
+{
+"a": 804.996535,
+"b": 805.196535,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/studio_wide_3_seated.png",
+"mode": "in"
+},
+{
+"a": 807.934348,
+"b": 814.96047,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_laugh.png",
+"mode": "in"
+},
+{
+"a": 810.4621846,
+"b": 814.96047,
+"kind": "img",
+"src": "/workspace/work/rtbp/production/graphics/ep01_panels/p9_chai_finale.png",
+"mode": "in",
+"top": true
+},
+{
+"a": 815.16047,
+"b": 822.623595,
+"kind": "clip",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/broll/05_sheru_chai_100_rupees.mp4",
+"off": 0.104938
+},
+{
+"a": 814.96047,
+"b": 815.16047,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/studio_wide_3_seated.png",
+"mode": "in"
+},
+{
+"a": 822.723595,
+"b": 825.9235950000001,
+"kind": "clip",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/meme_clips/16x9/20_sheru_song_studio.mp4",
+"off": 0.453878
+},
+{
+"a": 822.623595,
+"b": 822.723595,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/studio_wide_3_seated.png",
+"mode": "in"
+},
+{
+"a": 826.1235950000001,
+"b": 827.9735950000002,
+"kind": "clip",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/meme_clips/16x9/16_shabash_beta.mp4",
+"off": 0.0
+},
+{
+"a": 825.9235950000001,
+"b": 826.1235950000001,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/studio_wide_3_seated.png",
+"mode": "in"
+},
+{
+"a": 827.9735950000002,
+"b": 836.3618401000001,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_talk.png",
+"mode": "in"
+},
+{
+"a": 836.3618401000001,
+"b": 837.6618401000001,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/claude_laugh.png",
+"mode": "punch"
+},
+{
+"a": 837.6618401000001,
+"b": 842.8976770000002,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/host_talk.png",
+"mode": "in"
+},
+{
+"a": 843.1976770000001,
+"b": 847.0956770000001,
+"kind": "clip",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/meme_clips/16x9/10_end_laugh_risitas.mp4",
+"off": 0.0229167
+},
+{
+"a": 842.8976770000002,
+"b": 843.1976770000001,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/studio_wide_3_seated.png",
+"mode": "in"
+},
+{
+"a": 847.0956770000001,
+"b": 848.0956770000001,
+"kind": "img",
+"src": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/frames/studio_wide_3_seated.png",
+"mode": "out"
+}
+],
+"ovl": [
+{
+"kind": "caption",
+"a": 35.86666700000001,
+"b": 50.625851000000004,
+"id": "01",
+"sp": "R",
+"phrases": [
+{
+"a": 36.016667000000005,
+"words": [
+"Assalam",
+"o",
+"Alaikum",
+"doston,"
+],
+"idx": [
+0,
+1,
+2,
+3
+],
+"b": 37.626667000000005
+},
+{
+"a": 37.626667000000005,
+"words": [
+"main",
+"hoon",
+"Royal",
+"Bhai,"
+],
+"idx": [
+4,
+5,
+6,
+7
+],
+"b": 39.14666700000001
+},
+{
+"a": 39.14666700000001,
+"words": [
+"aur",
+"ye",
+"hai",
+"The",
+"Bot"
+],
+"idx": [
+8,
+9,
+10,
+11,
+12
+],
+"b": 40.586667000000006
+},
+{
+"a": 40.586667000000006,
+"words": [
+"Panel...",
+"jahan",
+"asli",
+"AI",
+"se"
+],
+"idx": [
+13,
+14,
+15,
+16,
+17
+],
+"b": 42.906667000000006
+},
+{
+"a": 42.906667000000006,
+"words": [
+"asli",
+"sawal",
+"hote",
+"hain,"
+],
+"idx": [
+18,
+19,
+20,
+21
+],
+"b": 44.373667000000005
+},
+{
+"a": 44.373667000000005,
+"words": [
+"aur",
+"jawab",
+"mein",
+"hum",
+"ek"
+],
+"idx": [
+22,
+23,
+24,
+25,
+26
+],
+"b": 46.10666700000001
+},
+{
+"a": 46.10666700000001,
+"words": [
+"lafz",
+"bhi",
+"nahi",
+"badalte."
+],
+"idx": [
+27,
+28,
+29,
+30
+],
+"b": 47.626667000000005
+},
+{
+"a": 47.626667000000005,
+"words": [
+"Aaj",
+"ke",
+"mehmaan:"
+],
+"idx": [
+31,
+32,
+33
+],
+"b": 48.86666700000001
+},
+{
+"a": 48.86666700000001,
+"words": [
+"ek",
+"taraf",
+"ChatGPT..."
+],
+"idx": [
+34,
+35,
+36
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 50.875851000000004,
+"b": 53.46197300000001,
+"id": "02",
+"sp": "R",
+"phrases": [
+{
+"a": 51.035851,
+"words": [
+"...aur",
+"doosri",
+"taraf",
+"Claude."
+],
+"idx": [
+0,
+1,
+2,
+3
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 53.761973000000005,
+"b": 60.188095000000004,
+"id": "03",
+"sp": "R",
+"phrases": [
+{
+"a": 53.921973,
+"words": [
+"Har",
+"round",
+"ka",
+"score",
+"lagega,"
+],
+"idx": [
+0,
+1,
+2,
+3,
+4
+],
+"b": 55.721973000000006
+},
+{
+"a": 55.721973000000006,
+"words": [
+"aur",
+"aakhir",
+"mein",
+"faisla",
+"main"
+],
+"idx": [
+5,
+6,
+7,
+8,
+9
+],
+"b": 57.561973
+},
+{
+"a": 57.561973,
+"words": [
+"khud",
+"sunaunga."
+],
+"idx": [
+10,
+11
+],
+"b": 58.858973000000006
+},
+{
+"a": 58.858973000000006,
+"words": [
+"Chalo",
+"shuru",
+"karte",
+"hain!"
+],
+"idx": [
+12,
+13,
+14,
+15
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 60.688095000000004,
+"b": 65.83421700000001,
+"id": "N01",
+"sp": "R",
+"phrases": [
+{
+"a": 60.928095000000006,
+"words": [
+"Aur",
+"aaj",
+"ka",
+"topic",
+"itna"
+],
+"idx": [
+0,
+1,
+2,
+3,
+4
+],
+"b": 62.768095
+},
+{
+"a": 62.768095,
+"words": [
+"bada",
+"hai",
+"ke..."
+],
+"idx": [
+5,
+6,
+7
+],
+"b": 64.128095
+},
+{
+"a": 64.128095,
+"words": [
+"topic",
+"khud",
+"aa",
+"gaya!"
+],
+"idx": [
+8,
+9,
+10,
+11
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 76.241884,
+"b": 83.55617,
+"id": "N02",
+"sp": "S",
+"phrases": [
+{
+"a": 77.121884,
+"words": [
+"Hello?",
+"Royal?"
+],
+"idx": [
+0,
+1
+],
+"b": 78.721884
+},
+{
+"a": 78.721884,
+"words": [
+"Mera",
+"naam",
+"kis",
+"ne",
+"liya?"
+],
+"idx": [
+2,
+3,
+4,
+5,
+6
+],
+"b": 80.241884
+},
+{
+"a": 80.241884,
+"words": [
+"Arban",
+"kharban",
+"tarban",
+"dollar",
+"ka"
+],
+"idx": [
+7,
+8,
+9,
+10,
+11
+],
+"b": 82.56188399999999
+},
+{
+"a": 82.56188399999999,
+"words": [
+"sher",
+"hoon",
+"main!"
+],
+"idx": [
+12,
+13,
+14
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 83.90616999999999,
+"b": 91.716782,
+"id": "N03",
+"sp": "R",
+"phrases": [
+{
+"a": 84.94617,
+"words": [
+"Sheru",
+"Bhai,"
+],
+"idx": [
+0,
+1
+],
+"b": 86.06616999999999
+},
+{
+"a": 86.06616999999999,
+"words": [
+"aaj",
+"aapki",
+"gareebi",
+"pe",
+"show"
+],
+"idx": [
+2,
+3,
+4,
+5,
+6
+],
+"b": 87.82616999999999
+},
+{
+"a": 87.82616999999999,
+"words": [
+"hai.",
+"Line",
+"pe",
+"rahiye,"
+],
+"idx": [
+7,
+8,
+9,
+10
+],
+"b": 90.06616999999999
+},
+{
+"a": 90.06616999999999,
+"words": [
+"aapko",
+"bhi",
+"sunna",
+"padega!"
+],
+"idx": [
+11,
+12,
+13,
+14
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 93.30680299999999,
+"b": 102.63251699999999,
+"id": "N04",
+"sp": "R",
+"phrases": [
+{
+"a": 93.46680299999998,
+"words": [
+"Rules",
+"simple",
+"hain:"
+],
+"idx": [
+0,
+1,
+2
+],
+"b": 94.62680299999998
+},
+{
+"a": 94.62680299999998,
+"words": [
+"har",
+"round",
+"ka",
+"ek",
+"point."
+],
+"idx": [
+3,
+4,
+5,
+6,
+7
+],
+"b": 96.10680299999999
+},
+{
+"a": 96.10680299999999,
+"words": [
+"Jo",
+"jhoot",
+"bolega,"
+],
+"idx": [
+8,
+9,
+10
+],
+"b": 97.30680299999999
+},
+{
+"a": 97.30680299999999,
+"words": [
+"uski",
+"CHAT",
+"LEAK",
+"hogi..."
+],
+"idx": [
+11,
+12,
+13,
+14
+],
+"b": 98.98680299999998
+},
+{
+"a": 98.98680299999998,
+"words": [
+"aur",
+"jo",
+"bahut",
+"lamba",
+"bolega..."
+],
+"idx": [
+15,
+16,
+17,
+18,
+19
+],
+"b": 101.38680299999999
+},
+{
+"a": 101.38680299999999,
+"words": [
+"uska",
+"SKIP!"
+],
+"idx": [
+20,
+21
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 103.58251699999998,
+"b": 107.86659899999998,
+"id": "04",
+"sp": "R",
+"phrases": [
+{
+"a": 103.66251699999998,
+"words": [
+"Pehla",
+"sawal."
+],
+"idx": [
+0,
+1
+],
+"b": 104.94251699999998
+},
+{
+"a": 104.94251699999998,
+"words": [
+"Sheru",
+"Bhai",
+"kaun",
+"hai?"
+],
+"idx": [
+2,
+3,
+4,
+5
+],
+"b": 106.70251699999999
+},
+{
+"a": 106.70251699999999,
+"words": [
+"Ek",
+"line",
+"mein."
+],
+"idx": [
+6,
+7,
+8
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 108.31659899999998,
+"b": 123.07578299999999,
+"id": "04b",
+"sp": "G",
+"phrases": [
+{
+"a": 108.47659899999998,
+"words": [
+"Sheru",
+"Bhai",
+"social",
+"media",
+"ka"
+],
+"idx": [
+0,
+1,
+2,
+3,
+4
+],
+"b": 110.39659899999998
+},
+{
+"a": 110.39659899999998,
+"words": [
+"ek",
+"fictional",
+"white",
+"lion",
+"character"
+],
+"idx": [
+5,
+6,
+7,
+8,
+9
+],
+"b": 112.95659899999998
+},
+{
+"a": 112.95659899999998,
+"words": [
+"hai,",
+"jo",
+"trillion-dollar",
+"ki",
+"boliyan"
+],
+"idx": [
+10,
+11,
+12,
+13,
+14
+],
+"b": 114.55659899999998
+},
+{
+"a": 114.55659899999998,
+"words": [
+"laga",
+"kar",
+"internet",
+"par",
+"apni"
+],
+"idx": [
+15,
+16,
+17,
+18,
+19
+],
+"b": 116.39659899999998
+},
+{
+"a": 116.39659899999998,
+"words": [
+"alag",
+"hi",
+"billionaire-style",
+"comedy",
+"chalata"
+],
+"idx": [
+20,
+21,
+22,
+23,
+24
+],
+"b": 118.31659899999998
+},
+{
+"a": 118.31659899999998,
+"words": [
+"hai...",
+"bhai",
+"ki",
+"aukaat",
+"nahi,"
+],
+"idx": [
+25,
+26,
+27,
+28,
+29
+],
+"b": 121.35659899999999
+},
+{
+"a": 121.35659899999999,
+"words": [
+"seedha",
+"GDP",
+"bolta",
+"hai!"
+],
+"idx": [
+30,
+31,
+32,
+33
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 123.37578299999998,
+"b": 127.81659899999998,
+"id": "05",
+"sp": "R",
+"phrases": [
+{
+"a": 124.33578299999998,
+"words": [
+"Seedha",
+"GDP!"
+],
+"idx": [
+0,
+1
+],
+"b": 126.36778299999999
+},
+{
+"a": 126.36778299999999,
+"words": [
+"Claude,",
+"aap?"
+],
+"idx": [
+2,
+3
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 128.26659899999999,
+"b": 148.459252,
+"id": "05b",
+"sp": "C",
+"phrases": [
+{
+"a": 128.506599,
+"words": [
+"Main",
+"Claude",
+"hoon,"
+],
+"idx": [
+0,
+1,
+2
+],
+"b": 129.786599
+},
+{
+"a": 129.786599,
+"words": [
+"aur",
+"sach",
+"bolun",
+"to",
+"'Sheru"
+],
+"idx": [
+3,
+4,
+5,
+6,
+7
+],
+"b": 131.98659899999998
+},
+{
+"a": 131.98659899999998,
+"words": [
+"Bhai'",
+"ke",
+"baare",
+"mein",
+"mujhe"
+],
+"idx": [
+8,
+9,
+10,
+11,
+12
+],
+"b": 133.18659899999997
+},
+{
+"a": 133.18659899999997,
+"words": [
+"pakka",
+"nahi",
+"pata."
+],
+"idx": [
+13,
+14,
+15
+],
+"b": 134.666599
+},
+{
+"a": 134.666599,
+"words": [
+"Search",
+"mein",
+"bhi",
+"koi",
+"white"
+],
+"idx": [
+16,
+17,
+18,
+19,
+20
+],
+"b": 135.946599
+},
+{
+"a": 135.946599,
+"words": [
+"lion",
+"nahi",
+"mila..."
+],
+"idx": [
+21,
+22,
+23
+],
+"b": 137.30659899999998
+},
+{
+"a": 137.30659899999998,
+"words": [
+"Agar",
+"woh",
+"trillion",
+"dollar",
+"ki"
+],
+"idx": [
+24,
+25,
+26,
+27,
+28
+],
+"b": 138.86659899999998
+},
+{
+"a": 138.86659899999998,
+"words": [
+"boliyan",
+"laga",
+"raha",
+"hai,"
+],
+"idx": [
+29,
+30,
+31,
+32
+],
+"b": 140.386599
+},
+{
+"a": 140.386599,
+"words": [
+"to",
+"mere",
+"hisaab",
+"se",
+"pehle"
+],
+"idx": [
+33,
+34,
+35,
+36,
+37
+],
+"b": 141.98659899999998
+},
+{
+"a": 141.98659899999998,
+"words": [
+"us",
+"boli",
+"ka",
+"calculator",
+"dhoondhna"
+],
+"idx": [
+38,
+39,
+40,
+41,
+42
+],
+"b": 143.826599
+},
+{
+"a": 143.826599,
+"words": [
+"chahiye,",
+"kyunki",
+"itne",
+"zeros",
+"to"
+],
+"idx": [
+43,
+44,
+45,
+46,
+47
+],
+"b": 146.226599
+},
+{
+"a": 146.226599,
+"words": [
+"mere",
+"context",
+"window",
+"mein",
+"bhi"
+],
+"idx": [
+48,
+49,
+50,
+51,
+52
+],
+"b": 147.546599
+},
+{
+"a": 147.546599,
+"words": [
+"nahi",
+"samate."
+],
+"idx": [
+53,
+54
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 152.362315,
+"b": 163.751703,
+"id": "05c",
+"sp": "R",
+"phrases": [
+{
+"a": 152.658315,
+"words": [
+"Claude",
+"bhai!"
+],
+"idx": [
+0,
+1
+],
+"b": 153.962315
+},
+{
+"a": 153.962315,
+"words": [
+"Sheru",
+"Bhai",
+"ke",
+"ek",
+"Short"
+],
+"idx": [
+2,
+3,
+4,
+5,
+6
+],
+"b": 155.482315
+},
+{
+"a": 155.482315,
+"words": [
+"pe",
+"6",
+"crore",
+"views",
+"hain,"
+],
+"idx": [
+7,
+8,
+9,
+10,
+11
+],
+"b": 157.242315
+},
+{
+"a": 157.242315,
+"words": [
+"aur",
+"aapke",
+"search",
+"ko",
+"ek"
+],
+"idx": [
+12,
+13,
+14,
+15,
+16
+],
+"b": 158.522315
+},
+{
+"a": 158.522315,
+"words": [
+"bhi",
+"sher",
+"nahi",
+"mila?"
+],
+"idx": [
+17,
+18,
+19,
+20
+],
+"b": 159.882315
+},
+{
+"a": 159.882315,
+"words": [
+"Imaandari",
+"ke",
+"liye",
+"poore",
+"number,"
+],
+"idx": [
+21,
+22,
+23,
+24,
+25
+],
+"b": 162.122315
+},
+{
+"a": 162.122315,
+"words": [
+"search",
+"ke",
+"liye",
+"zero!"
+],
+"idx": [
+26,
+27,
+28,
+29
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 164.851703,
+"b": 169.135785,
+"id": "N05",
+"sp": "S",
+"phrases": [
+{
+"a": 165.01170299999998,
+"words": [
+"Search",
+"mein",
+"nahi",
+"mila?"
+],
+"idx": [
+0,
+1,
+2,
+3
+],
+"b": 166.49970299999998
+},
+{
+"a": 166.49970299999998,
+"words": [
+"Bhai,",
+"main",
+"search",
+"se",
+"bada"
+],
+"idx": [
+4,
+5,
+6,
+7,
+8
+],
+"b": 168.57170299999999
+},
+{
+"a": 168.57170299999999,
+"words": [
+"hoon!"
+],
+"idx": [
+9
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 171.18578499999998,
+"b": 178.656805,
+"id": "06",
+"sp": "R",
+"phrases": [
+{
+"a": 171.46578499999998,
+"words": [
+"Socho",
+"Sheru",
+"Bhai",
+"ek",
+"subah"
+],
+"idx": [
+0,
+1,
+2,
+3,
+4
+],
+"b": 174.06578499999998
+},
+{
+"a": 174.06578499999998,
+"words": [
+"uthe,",
+"bank",
+"balance",
+"zero."
+],
+"idx": [
+5,
+6,
+7,
+8
+],
+"b": 177.425785
+},
+{
+"a": 177.425785,
+"words": [
+"Sabse",
+"pehla",
+"kaam?"
+],
+"idx": [
+9,
+10,
+11
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 179.10680499999998,
+"b": 195.53782499999997,
+"id": "06b",
+"sp": "G",
+"phrases": [
+{
+"a": 180.30680499999997,
+"words": [
+"Sheru",
+"Bhai",
+"sabse",
+"pehle",
+"apna"
+],
+"idx": [
+0,
+1,
+2,
+3,
+4
+],
+"b": 182.22680499999998
+},
+{
+"a": 182.22680499999998,
+"words": [
+"bank",
+"account",
+"nahi,"
+],
+"idx": [
+5,
+6,
+7
+],
+"b": 183.50680499999999
+},
+{
+"a": 183.50680499999999,
+"words": [
+"apni",
+"shakal",
+"check",
+"karega",
+"ke"
+],
+"idx": [
+8,
+9,
+10,
+11,
+12
+],
+"b": 185.42680499999997
+},
+{
+"a": 185.42680499999997,
+"words": [
+"kahin",
+"white",
+"lion",
+"se",
+"white"
+],
+"idx": [
+13,
+14,
+15,
+16,
+17
+],
+"b": 187.50680499999999
+},
+{
+"a": 187.50680499999999,
+"words": [
+"mouse",
+"toh",
+"nahi",
+"ban",
+"gaya!"
+],
+"idx": [
+18,
+19,
+20,
+21,
+22
+],
+"b": 189.066805
+},
+{
+"a": 189.066805,
+"words": [
+"Phir",
+"Instagram",
+"Live",
+"aakar",
+"bolega:"
+],
+"idx": [
+23,
+24,
+25,
+26,
+27
+],
+"b": 191.82680499999998
+},
+{
+"a": 191.82680499999998,
+"words": [
+"'Paisa",
+"temporary",
+"tha,"
+],
+"idx": [
+28,
+29,
+30
+],
+"b": 193.906805
+},
+{
+"a": 193.906805,
+"words": [
+"aukaat",
+"trillion-dollar",
+"wali",
+"hai!'"
+],
+"idx": [
+31,
+32,
+33,
+34
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 199.00678299999996,
+"b": 204.25739499999995,
+"id": "N06",
+"sp": "R",
+"phrases": [
+{
+"a": 200.04678299999995,
+"words": [
+"White",
+"lion",
+"se",
+"white",
+"mouse!"
+],
+"idx": [
+0,
+1,
+2,
+3,
+4
+],
+"b": 202.67078299999994
+},
+{
+"a": 202.67078299999994,
+"words": [
+"Claude,",
+"aap?"
+],
+"idx": [
+5,
+6
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 205.65739499999992,
+"b": 223.60351699999993,
+"id": "06c",
+"sp": "C",
+"phrases": [
+{
+"a": 205.81739499999992,
+"words": [
+"...Sheru",
+"Bhai",
+"pehle",
+"phone",
+"uthayega"
+],
+"idx": [
+0,
+1,
+2,
+3,
+4
+],
+"b": 207.97739499999992
+},
+{
+"a": 207.97739499999992,
+"words": [
+"aur",
+"bank",
+"ka",
+"message",
+"dobara"
+],
+"idx": [
+5,
+6,
+7,
+8,
+9
+],
+"b": 209.5773949999999
+},
+{
+"a": 209.5773949999999,
+"words": [
+"padhega,",
+"is",
+"umeed",
+"mein",
+"ki"
+],
+"idx": [
+10,
+11,
+12,
+13,
+14
+],
+"b": 211.51739499999994
+},
+{
+"a": 211.51739499999994,
+"words": [
+"zero",
+"ke",
+"aage",
+"kahin",
+"'trillion'"
+],
+"idx": [
+15,
+16,
+17,
+18,
+19
+],
+"b": 213.25739499999992
+},
+{
+"a": 213.25739499999992,
+"words": [
+"likha",
+"ho."
+],
+"idx": [
+20,
+21
+],
+"b": 214.29739499999994
+},
+{
+"a": 214.29739499999994,
+"words": [
+"Phir",
+"shayad",
+"wo",
+"social",
+"media"
+],
+"idx": [
+22,
+23,
+24,
+25,
+26
+],
+"b": 215.93739499999992
+},
+{
+"a": 215.93739499999992,
+"words": [
+"par",
+"jaakar",
+"likhega",
+"'Jungle",
+"mein"
+],
+"idx": [
+27,
+28,
+29,
+30,
+31
+],
+"b": 218.0173949999999
+},
+{
+"a": 218.0173949999999,
+"words": [
+"halaat",
+"kharab",
+"hain,"
+],
+"idx": [
+32,
+33,
+34
+],
+"b": 219.33739499999993
+},
+{
+"a": 219.33739499999993,
+"words": [
+"share",
+"karo,'",
+"kyunki",
+"followers",
+"ka"
+],
+"idx": [
+35,
+36,
+37,
+38,
+39
+],
+"b": 221.53739499999992
+},
+{
+"a": 221.53739499999992,
+"words": [
+"paisa",
+"to",
+"abhi",
+"bhi",
+"baaki"
+],
+"idx": [
+40,
+41,
+42,
+43,
+44
+],
+"b": 223.17739499999993
+},
+{
+"a": 223.17739499999993,
+"words": [
+"hai."
+],
+"idx": [
+45
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 225.28343399999994,
+"b": 231.55282199999994,
+"id": "07",
+"sp": "R",
+"phrases": [
+{
+"a": 226.48343399999993,
+"words": [
+"Jungle",
+"mein",
+"halaat",
+"kharab",
+"hain,"
+],
+"idx": [
+0,
+1,
+2,
+3,
+4
+],
+"b": 228.56343399999994
+},
+{
+"a": 228.56343399999994,
+"words": [
+"share",
+"karo!\"",
+"Ye",
+"round",
+"barabar!"
+],
+"idx": [
+5,
+6,
+7,
+8,
+9
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 233.40282199999993,
+"b": 242.88527099999993,
+"id": "08",
+"sp": "R",
+"phrases": [
+{
+"a": 234.60282199999992,
+"words": [
+"Jo",
+"sher",
+"auction",
+"mein",
+"\"arban"
+],
+"idx": [
+0,
+1,
+2,
+3,
+4
+],
+"b": 236.92282199999994
+},
+{
+"a": 236.92282199999994,
+"words": [
+"kharban",
+"tarban",
+"dollar\"",
+"bolta",
+"tha,"
+],
+"idx": [
+5,
+6,
+7,
+8,
+9
+],
+"b": 240.44282199999992
+},
+{
+"a": 240.44282199999992,
+"words": [
+"wo",
+"ab",
+"mandi",
+"mein",
+"aalu"
+],
+"idx": [
+10,
+11,
+12,
+13,
+14
+],
+"b": 241.80282199999994
+},
+{
+"a": 241.80282199999994,
+"words": [
+"kaise",
+"khareedega?"
+],
+"idx": [
+15,
+16
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 243.33527099999992,
+"b": 263.0577199999999,
+"id": "08b",
+"sp": "G",
+"phrases": [
+{
+"a": 243.49527099999992,
+"words": [
+"Sheru",
+"Bhai",
+"mandi",
+"mein",
+"entry"
+],
+"idx": [
+0,
+1,
+2,
+3,
+4
+],
+"b": 245.41527099999993
+},
+{
+"a": 245.41527099999993,
+"words": [
+"maarta",
+"hai,"
+],
+"idx": [
+5,
+6
+],
+"b": 246.33527099999992
+},
+{
+"a": 246.33527099999992,
+"words": [
+"chashma",
+"neeche",
+"karke",
+"bolta",
+"hai:"
+],
+"idx": [
+7,
+8,
+9,
+10,
+11
+],
+"b": 248.59227099999993
+},
+{
+"a": 248.59227099999993,
+"words": [
+"'Bhai,",
+"ek",
+"kilo",
+"aalu",
+"ke"
+],
+"idx": [
+12,
+13,
+14,
+15,
+16
+],
+"b": 250.57527099999993
+},
+{
+"a": 250.57527099999993,
+"words": [
+"kitne",
+"arban",
+"kharban",
+"tarban",
+"dollar?'"
+],
+"idx": [
+17,
+18,
+19,
+20,
+21
+],
+"b": 253.2322709999999
+},
+{
+"a": 253.2322709999999,
+"words": [
+"Sabzi",
+"wala",
+"kehta",
+"hai,"
+],
+"idx": [
+22,
+23,
+24,
+25
+],
+"b": 254.5882709999999
+},
+{
+"a": 254.5882709999999,
+"words": [
+"'Bhai",
+"50",
+"rupaye",
+"kilo!'",
+"Sheru"
+],
+"idx": [
+26,
+27,
+28,
+29,
+30
+],
+"b": 256.93527099999994
+},
+{
+"a": 256.93527099999994,
+"words": [
+"bolta",
+"hai,"
+],
+"idx": [
+31,
+32
+],
+"b": 257.8952709999999
+},
+{
+"a": 257.8952709999999,
+"words": [
+"'Cash",
+"nahi",
+"hai,"
+],
+"idx": [
+33,
+34,
+35
+],
+"b": 258.9752709999999
+},
+{
+"a": 258.9752709999999,
+"words": [
+"udhaar",
+"likh",
+"le,"
+],
+"idx": [
+36,
+37,
+38
+],
+"b": 260.0952709999999
+},
+{
+"a": 260.0952709999999,
+"words": [
+"agle",
+"auction",
+"mein",
+"poori",
+"mandi"
+],
+"idx": [
+39,
+40,
+41,
+42,
+43
+],
+"b": 262.05527099999995
+},
+{
+"a": 262.05527099999995,
+"words": [
+"khareed",
+"lunga!'"
+],
+"idx": [
+44,
+45
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 266.4665739999999,
+"b": 272.0306559999999,
+"id": "N07",
+"sp": "R",
+"phrases": [
+{
+"a": 267.3465739999999,
+"words": [
+"Udhaar",
+"likh",
+"le!"
+],
+"idx": [
+0,
+1,
+2
+],
+"b": 268.7865739999999
+},
+{
+"a": 268.7865739999999,
+"words": [
+"Mandi",
+"wale",
+"ka",
+"chehra",
+"dekhna"
+],
+"idx": [
+3,
+4,
+5,
+6,
+7
+],
+"b": 270.38657399999994
+},
+{
+"a": 270.38657399999994,
+"words": [
+"tha!",
+"Claude?"
+],
+"idx": [
+8,
+9
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 272.4306559999999,
+"b": 298.3963699999999,
+"id": "08c",
+"sp": "C",
+"phrases": [
+{
+"a": 272.6706559999999,
+"words": [
+"Socho,",
+"wo",
+"sabzi",
+"wale",
+"se"
+],
+"idx": [
+0,
+1,
+2,
+3,
+4
+],
+"b": 274.71065599999986
+},
+{
+"a": 274.71065599999986,
+"words": [
+"bolta",
+"hai",
+"'aalu",
+"ke",
+"liye"
+],
+"idx": [
+5,
+6,
+7,
+8,
+9
+],
+"b": 276.6706559999999
+},
+{
+"a": 276.6706559999999,
+"words": [
+"arban",
+"dollar!'",
+"aur",
+"dukaandaar",
+"jawab"
+],
+"idx": [
+10,
+11,
+12,
+13,
+14
+],
+"b": 279.1106559999999
+},
+{
+"a": 279.1106559999999,
+"words": [
+"deta",
+"hai",
+"'bhai,"
+],
+"idx": [
+15,
+16,
+17
+],
+"b": 280.83065599999986
+},
+{
+"a": 280.83065599999986,
+"words": [
+"sirf",
+"aath",
+"rupay",
+"kilo,"
+],
+"idx": [
+18,
+19,
+20,
+21
+],
+"b": 282.4706559999999
+},
+{
+"a": 282.4706559999999,
+"words": [
+"aur",
+"zara",
+"dheere",
+"bolo,"
+],
+"idx": [
+22,
+23,
+24,
+25
+],
+"b": 283.95065599999987
+},
+{
+"a": 283.95065599999987,
+"words": [
+"tamatar",
+"darr",
+"jayenge.'",
+"Phir",
+"wo"
+],
+"idx": [
+26,
+27,
+28,
+29,
+30
+],
+"b": 286.9906559999999
+},
+{
+"a": 286.9906559999999,
+"words": [
+"aadat",
+"se",
+"boli",
+"lagane",
+"lagta"
+],
+"idx": [
+31,
+32,
+33,
+34,
+35
+],
+"b": 288.56365599999987
+},
+{
+"a": 288.56365599999987,
+"words": [
+"hai,",
+"'aadha",
+"kilo,"
+],
+"idx": [
+36,
+37,
+38
+],
+"b": 290.1906559999999
+},
+{
+"a": 290.1906559999999,
+"words": [
+"ek",
+"kharab,"
+],
+"idx": [
+39,
+40
+],
+"b": 291.2306559999999
+},
+{
+"a": 291.2306559999999,
+"words": [
+"do",
+"kharab...',"
+],
+"idx": [
+41,
+42
+],
+"b": 292.5006559999999
+},
+{
+"a": 292.5006559999999,
+"words": [
+"aur",
+"aakhir",
+"mein",
+"thaila",
+"uthakar"
+],
+"idx": [
+43,
+44,
+45,
+46,
+47
+],
+"b": 294.4706559999999
+},
+{
+"a": 294.4706559999999,
+"words": [
+"chupchaap",
+"bolta",
+"hai",
+"'bhaiya,"
+],
+"idx": [
+48,
+49,
+50,
+51
+],
+"b": 296.8706559999999
+},
+{
+"a": 296.8706559999999,
+"words": [
+"thoda",
+"dhaniya",
+"free?'"
+],
+"idx": [
+52,
+53,
+54
+],
+"b": null
+}
+],
+"specials": [
+{
+"k": 53,
+"kind": "slide",
+"t": 297.4706559999999
+}
+]
+},
+{
+"kind": "caption",
+"a": 301.7909739999999,
+"b": 309.41872899999987,
+"id": "08d",
+"sp": "R",
+"phrases": [
+{
+"a": 303.07097399999986,
+"words": [
+"\"Tamatar",
+"darr",
+"jayenge\"",
+"aur",
+"\"thoda"
+],
+"idx": [
+0,
+1,
+2,
+3,
+4
+],
+"b": 306.1109739999999
+},
+{
+"a": 306.1109739999999,
+"words": [
+"dhaniya",
+"free\"!"
+],
+"idx": [
+5,
+6
+],
+"b": 307.5509739999999
+},
+{
+"a": 307.5509739999999,
+"words": [
+"Ye",
+"round",
+"Claude",
+"ka!"
+],
+"idx": [
+7,
+8,
+9,
+10
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 310.81872899999985,
+"b": 320.53627999999986,
+"id": "N08",
+"sp": "R",
+"phrases": [
+{
+"a": 310.9787289999999,
+"words": [
+"Score",
+"barabar!"
+],
+"idx": [
+0,
+1
+],
+"b": 312.49872899999986
+},
+{
+"a": 312.49872899999986,
+"words": [
+"Ab",
+"tak",
+"aap",
+"kis",
+"ki"
+],
+"idx": [
+2,
+3,
+4,
+5,
+6
+],
+"b": 313.57872899999984
+},
+{
+"a": 313.57872899999984,
+"words": [
+"team",
+"mein",
+"ho?"
+],
+"idx": [
+7,
+8,
+9
+],
+"b": 314.5387289999999
+},
+{
+"a": 314.5387289999999,
+"words": [
+"Comment",
+"mein",
+"likho,"
+],
+"idx": [
+10,
+11,
+12
+],
+"b": 315.29872899999987
+},
+{
+"a": 315.29872899999987,
+"words": [
+"ChatGPT",
+"ya",
+"Claude."
+],
+"idx": [
+13,
+14,
+15
+],
+"b": 317.29872899999987
+},
+{
+"a": 317.29872899999987,
+"words": [
+"Aur",
+"haan..."
+],
+"idx": [
+16,
+17
+],
+"b": 318.37872899999985
+},
+{
+"a": 318.37872899999985,
+"words": [
+"agla",
+"round",
+"naukri",
+"ka",
+"hai!"
+],
+"idx": [
+18,
+19,
+20,
+21,
+22
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 322.1862799999999,
+"b": 325.7389329999999,
+"id": "09",
+"sp": "R",
+"phrases": [
+{
+"a": 322.4692799999999,
+"words": [
+"Gareeb",
+"Sheru",
+"ko",
+"naukri",
+"chahiye."
+],
+"idx": [
+0,
+1,
+2,
+3,
+4
+],
+"b": 325.0662799999999
+},
+{
+"a": 325.0662799999999,
+"words": [
+"Kaunsi?"
+],
+"idx": [
+5
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 326.1889329999999,
+"b": 343.8999529999999,
+"id": "10",
+"sp": "G",
+"phrases": [
+{
+"a": 326.34893299999993,
+"words": [
+"Sheru",
+"Bhai",
+"ko",
+"auctioneer",
+"ki"
+],
+"idx": [
+0,
+1,
+2,
+3,
+4
+],
+"b": 327.9889329999999
+},
+{
+"a": 327.9889329999999,
+"words": [
+"naukri",
+"suit",
+"karegi,"
+],
+"idx": [
+5,
+6,
+7
+],
+"b": 329.4689329999999
+},
+{
+"a": 329.4689329999999,
+"words": [
+"kyunki",
+"trillion-dollar",
+"ki",
+"boliyan",
+"lagane"
+],
+"idx": [
+8,
+9,
+10,
+11,
+12
+],
+"b": 331.2289329999999
+},
+{
+"a": 331.2289329999999,
+"words": [
+"ka",
+"experience",
+"toh",
+"hai",
+"hi!"
+],
+"idx": [
+13,
+14,
+15,
+16,
+17
+],
+"b": 332.5889329999999
+},
+{
+"a": 332.5889329999999,
+"words": [
+"Bas",
+"farq",
+"itna",
+"hoga",
+"ke"
+],
+"idx": [
+18,
+19,
+20,
+21,
+22
+],
+"b": 335.6689329999999
+},
+{
+"a": 335.6689329999999,
+"words": [
+"pehle",
+"arabon",
+"mein",
+"bolta",
+"tha,"
+],
+"idx": [
+23,
+24,
+25,
+26,
+27
+],
+"b": 337.6289329999999
+},
+{
+"a": 337.6289329999999,
+"words": [
+"ab",
+"sabzi",
+"mandi",
+"mein",
+"'50"
+],
+"idx": [
+28,
+29,
+30,
+31,
+32
+],
+"b": 339.5489329999999
+},
+{
+"a": 339.5489329999999,
+"words": [
+"rupaye",
+"ek",
+"baar,"
+],
+"idx": [
+33,
+34,
+35
+],
+"b": 340.5089329999999
+},
+{
+"a": 340.5089329999999,
+"words": [
+"50",
+"rupaye",
+"do",
+"baar!'",
+"chillayega."
+],
+"idx": [
+36,
+37,
+38,
+39,
+40
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 344.3499529999999,
+"b": 358.1426059999999,
+"id": "11",
+"sp": "C",
+"phrases": [
+{
+"a": 344.50995299999994,
+"words": [
+"Mera",
+"vote",
+"'auctioneer'",
+"ki",
+"naukri"
+],
+"idx": [
+0,
+1,
+2,
+3,
+4
+],
+"b": 346.38995299999993
+},
+{
+"a": 346.38995299999993,
+"words": [
+"ko",
+"jata",
+"hai,"
+],
+"idx": [
+5,
+6,
+7
+],
+"b": 347.4699529999999
+},
+{
+"a": 347.4699529999999,
+"words": [
+"jahan",
+"boli",
+"lagane",
+"ka",
+"talent"
+],
+"idx": [
+8,
+9,
+10,
+11,
+12
+],
+"b": 349.12295299999994
+},
+{
+"a": 349.12295299999994,
+"words": [
+"kaam",
+"aayega,"
+],
+"idx": [
+13,
+14
+],
+"b": 350.3499529999999
+},
+{
+"a": 350.3499529999999,
+"words": [
+"bas",
+"ab",
+"bolna",
+"hoga",
+"'aaloo,"
+],
+"idx": [
+15,
+16,
+17,
+18,
+19
+],
+"b": 352.8569529999999
+},
+{
+"a": 352.8569529999999,
+"words": [
+"pyaaz,",
+"tamatar,"
+],
+"idx": [
+20,
+21
+],
+"b": 354.06995299999994
+},
+{
+"a": 354.06995299999994,
+"words": [
+"sold!'",
+"aur",
+"rakam",
+"trillion",
+"ki"
+],
+"idx": [
+22,
+23,
+24,
+25,
+26
+],
+"b": 356.3499529999999
+},
+{
+"a": 356.3499529999999,
+"words": [
+"jagah",
+"teen",
+"sau",
+"rupay",
+"hogi."
+],
+"idx": [
+27,
+28,
+29,
+30,
+31
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 360.2600229999999,
+"b": 370.63063499999987,
+"id": "12",
+"sp": "R",
+"phrases": [
+{
+"a": 360.4200229999999,
+"words": [
+"Ruko",
+"ruko!"
+],
+"idx": [
+0,
+1
+],
+"b": 361.54002299999985
+},
+{
+"a": 361.54002299999985,
+"words": [
+"Dono",
+"ka",
+"jawab",
+"ek",
+"hi"
+],
+"idx": [
+2,
+3,
+4,
+5,
+6
+],
+"b": 363.3800229999999
+},
+{
+"a": 363.3800229999999,
+"words": [
+"\u2014",
+"auctioneer!"
+],
+"idx": [
+7,
+8
+],
+"b": 364.78002299999986
+},
+{
+"a": 364.78002299999986,
+"words": [
+"Kisi",
+"ne",
+"kisi",
+"ki",
+"copy"
+],
+"idx": [
+9,
+10,
+11,
+12,
+13
+],
+"b": 365.7000229999999
+},
+{
+"a": 365.7000229999999,
+"words": [
+"ki",
+"hai",
+"kya?"
+],
+"idx": [
+14,
+15,
+16
+],
+"b": 367.9400229999999
+},
+{
+"a": 367.9400229999999,
+"words": [
+"Chalo,",
+"dono",
+"ko",
+"aadha",
+"aadha"
+],
+"idx": [
+17,
+18,
+19,
+20,
+21
+],
+"b": 369.9400229999999
+},
+{
+"a": 369.9400229999999,
+"words": [
+"point."
+],
+"idx": [
+22
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 374.5062389999999,
+"b": 379.9135859999999,
+"id": "N09",
+"sp": "R",
+"phrases": [
+{
+"a": 374.6662389999999,
+"words": [
+"Ab",
+"asli",
+"test."
+],
+"idx": [
+0,
+1,
+2
+],
+"b": 376.58623899999986
+},
+{
+"a": 376.58623899999986,
+"words": [
+"Sheru",
+"Bhai",
+"ko",
+"wapas",
+"ameer"
+],
+"idx": [
+3,
+4,
+5,
+6,
+7
+],
+"b": 378.1062389999999
+},
+{
+"a": 378.1062389999999,
+"words": [
+"banao...",
+"teen",
+"step",
+"mein!"
+],
+"idx": [
+8,
+9,
+10,
+11
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 380.3635859999999,
+"b": 399.4329739999999,
+"id": "13",
+"sp": "G",
+"phrases": [
+{
+"a": 380.50358599999987,
+"words": [
+"Bilkul!",
+"Sheru",
+"Bhai",
+"ka",
+"comeback"
+],
+"idx": [
+0,
+1,
+2,
+3,
+4
+],
+"b": 382.70358599999986
+},
+{
+"a": 382.70358599999986,
+"words": [
+"plan",
+"suno:"
+],
+"idx": [
+5,
+6
+],
+"b": 383.6035859999999
+},
+{
+"a": 383.6035859999999,
+"words": [
+"Pehla,",
+"social",
+"media",
+"par",
+"apni"
+],
+"idx": [
+7,
+8,
+9,
+10,
+11
+],
+"b": 385.6835859999999
+},
+{
+"a": 385.6835859999999,
+"words": [
+"auction",
+"videos",
+"dobara",
+"shuru",
+"karega."
+],
+"idx": [
+12,
+13,
+14,
+15,
+16
+],
+"b": 388.00358599999987
+},
+{
+"a": 388.00358599999987,
+"words": [
+"Doosra,",
+"Aalo",
+"Don",
+"aur",
+"Baingan"
+],
+"idx": [
+17,
+18,
+19,
+20,
+21
+],
+"b": 390.0435859999999
+},
+{
+"a": 390.0435859999999,
+"words": [
+"Seth",
+"ke",
+"saath",
+"business",
+"partnership"
+],
+"idx": [
+22,
+23,
+24,
+25,
+26
+],
+"b": 391.64358599999986
+},
+{
+"a": 391.64358599999986,
+"words": [
+"karega.",
+"Teesra,"
+],
+"idx": [
+27,
+28
+],
+"b": 393.2165859999999
+},
+{
+"a": 393.2165859999999,
+"words": [
+"apna",
+"golden",
+"chain",
+"brand",
+"launch"
+],
+"idx": [
+29,
+30,
+31,
+32,
+33
+],
+"b": 394.9235859999999
+},
+{
+"a": 394.9235859999999,
+"words": [
+"karega.",
+"Bas",
+"is",
+"baar",
+"trillion"
+],
+"idx": [
+34,
+35,
+36,
+37,
+38
+],
+"b": 397.1635859999999
+},
+{
+"a": 397.1635859999999,
+"words": [
+"nahi,",
+"pehle",
+"teen",
+"sau",
+"rupaye"
+],
+"idx": [
+39,
+40,
+41,
+42,
+43
+],
+"b": 398.81658599999986
+},
+{
+"a": 398.81658599999986,
+"words": [
+"kama",
+"le!"
+],
+"idx": [
+44,
+45
+],
+"b": null
+}
+],
+"specials": [
+{
+"k": 31,
+"kind": "form",
+"t": 394.0435859999999
+}
+]
+},
+{
+"kind": "caption",
+"a": 401.9328489999999,
+"b": 408.6201959999999,
+"id": "N10",
+"sp": "R",
+"phrases": [
+{
+"a": 402.2528489999999,
+"words": [
+"Aalo",
+"Don",
+"aur",
+"Baingan",
+"Seth!"
+],
+"idx": [
+0,
+1,
+2,
+3,
+4
+],
+"b": 404.8128489999999
+},
+{
+"a": 404.8128489999999,
+"words": [
+"Business",
+"partner",
+"bhi",
+"sabzi!"
+],
+"idx": [
+5,
+6,
+7,
+8
+],
+"b": 406.9388489999999
+},
+{
+"a": 406.9388489999999,
+"words": [
+"Claude,",
+"aapka",
+"plan?"
+],
+"idx": [
+9,
+10,
+11
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 410.0201959999999,
+"b": 432.3810119999999,
+"id": "13b",
+"sp": "C",
+"phrases": [
+{
+"a": 410.2501959999999,
+"words": [
+"Mera",
+"mazaaki",
+"3",
+"step",
+"plan"
+],
+"idx": [
+0,
+1,
+2,
+3,
+4
+],
+"b": 412.3401959999999
+},
+{
+"a": 412.3401959999999,
+"words": [
+"yeh",
+"hai:"
+],
+"idx": [
+5,
+6
+],
+"b": 413.2601959999999
+},
+{
+"a": 413.2601959999999,
+"words": [
+"pehle,",
+"aalu",
+"bechna",
+"seekho",
+"aur"
+],
+"idx": [
+7,
+8,
+9,
+10,
+11
+],
+"b": 415.7801959999999
+},
+{
+"a": 415.7801959999999,
+"words": [
+"boli",
+"ko",
+"trillion",
+"se",
+"teen"
+],
+"idx": [
+12,
+13,
+14,
+15,
+16
+],
+"b": 417.54019599999987
+},
+{
+"a": 417.54019599999987,
+"words": [
+"sau",
+"rupay",
+"par",
+"le",
+"aao."
+],
+"idx": [
+17,
+18,
+19,
+20,
+21
+],
+"b": 419.0201959999999
+},
+{
+"a": 419.0201959999999,
+"words": [
+"Doosra,",
+"white",
+"suit",
+"ko",
+"'brand"
+],
+"idx": [
+22,
+23,
+24,
+25,
+26
+],
+"b": 421.3801959999999
+},
+{
+"a": 421.3801959999999,
+"words": [
+"ambassador'",
+"bolkar",
+"sabzi",
+"mandi",
+"ka"
+],
+"idx": [
+27,
+28,
+29,
+30,
+31
+],
+"b": 423.5801959999999
+},
+{
+"a": 423.5801959999999,
+"words": [
+"chehra",
+"ban",
+"jao."
+],
+"idx": [
+32,
+33,
+34
+],
+"b": 424.8201959999999
+},
+{
+"a": 424.8201959999999,
+"words": [
+"Teesra,",
+"jab",
+"aalu",
+"ke",
+"bhaav"
+],
+"idx": [
+35,
+36,
+37,
+38,
+39
+],
+"b": 427.1401959999999
+},
+{
+"a": 427.1401959999999,
+"words": [
+"sach",
+"mein",
+"trillion",
+"tak",
+"pahunch"
+],
+"idx": [
+40,
+41,
+42,
+43,
+44
+],
+"b": 428.5531959999999
+},
+{
+"a": 428.5531959999999,
+"words": [
+"jayein,",
+"to",
+"bolo",
+"'yeh",
+"sab"
+],
+"idx": [
+45,
+46,
+47,
+48,
+49
+],
+"b": 430.4601959999999
+},
+{
+"a": 430.4601959999999,
+"words": [
+"maine",
+"pehle",
+"hi",
+"predict",
+"kiya"
+],
+"idx": [
+50,
+51,
+52,
+53,
+54
+],
+"b": 431.9401959999999
+},
+{
+"a": 431.9401959999999,
+"words": [
+"tha!'"
+],
+"idx": [
+55
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 434.9987619999999,
+"b": 443.43631299999987,
+"id": "14",
+"sp": "R",
+"phrases": [
+{
+"a": 435.07876199999987,
+"words": [
+"Claude,",
+"ek",
+"sher",
+"ke",
+"liye"
+],
+"idx": [
+0,
+1,
+2,
+3,
+4
+],
+"b": 437.0387619999999
+},
+{
+"a": 437.0387619999999,
+"words": [
+"bhi",
+"money",
+"advice",
+"nahi?"
+],
+"idx": [
+5,
+6,
+7,
+8
+],
+"b": 439.4787619999999
+},
+{
+"a": 439.4787619999999,
+"words": [
+"Bhai,",
+"wo",
+"cartoon",
+"hai!"
+],
+"idx": [
+9,
+10,
+11,
+12
+],
+"b": 441.8787619999999
+},
+{
+"a": 441.8787619999999,
+"words": [
+"Point",
+"ChatGPT",
+"ko."
+],
+"idx": [
+13,
+14,
+15
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 445.3863129999999,
+"b": 451.18549699999994,
+"id": "N11",
+"sp": "R",
+"phrases": [
+{
+"a": 445.6263129999999,
+"words": [
+"Mazaak",
+"bahut",
+"ho",
+"gaya."
+],
+"idx": [
+0,
+1,
+2,
+3
+],
+"b": 447.30631299999993
+},
+{
+"a": 447.30631299999993,
+"words": [
+"Ek",
+"seedha",
+"sawal:"
+],
+"idx": [
+4,
+5,
+6
+],
+"b": 448.7863129999999
+},
+{
+"a": 448.7863129999999,
+"words": [
+"is",
+"kahani",
+"se",
+"seekh",
+"kya"
+],
+"idx": [
+7,
+8,
+9,
+10,
+11
+],
+"b": 450.42631299999994
+},
+{
+"a": 450.42631299999994,
+"words": [
+"milti",
+"hai?"
+],
+"idx": [
+12,
+13
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 451.78549699999996,
+"b": 471.351211,
+"id": "15a",
+"sp": "G",
+"phrases": [
+{
+"a": 451.945497,
+"words": [
+"Sheru",
+"Bhai",
+"ki",
+"kahani",
+"sikhati"
+],
+"idx": [
+0,
+1,
+2,
+3,
+4
+],
+"b": 453.62549699999994
+},
+{
+"a": 453.62549699999994,
+"words": [
+"hai",
+"ke",
+"paisa",
+"chala",
+"jaye"
+],
+"idx": [
+5,
+6,
+7,
+8,
+9
+],
+"b": 455.585497
+},
+{
+"a": 455.585497,
+"words": [
+"toh",
+"insaan",
+"chhota",
+"nahi",
+"hota,"
+],
+"idx": [
+10,
+11,
+12,
+13,
+14
+],
+"b": 458.025497
+},
+{
+"a": 458.025497,
+"words": [
+"asli",
+"daulat",
+"uska",
+"confidence,"
+],
+"idx": [
+15,
+16,
+17,
+18
+],
+"b": 460.47849699999995
+},
+{
+"a": 460.47849699999995,
+"words": [
+"skills",
+"aur",
+"himmat",
+"hoti",
+"hai."
+],
+"idx": [
+19,
+20,
+21,
+22,
+23
+],
+"b": 462.98549699999995
+},
+{
+"a": 462.98549699999995,
+"words": [
+"Mushkil",
+"waqt",
+"mein",
+"ego",
+"nahi,"
+],
+"idx": [
+24,
+25,
+26,
+27,
+28
+],
+"b": 465.06549699999994
+},
+{
+"a": 465.06549699999994,
+"words": [
+"mehnat",
+"kaam",
+"aati",
+"hai."
+],
+"idx": [
+29,
+30,
+31,
+32
+],
+"b": 466.66549699999996
+},
+{
+"a": 466.66549699999996,
+"words": [
+"Aur",
+"haan,"
+],
+"idx": [
+33,
+34
+],
+"b": 467.705497
+},
+{
+"a": 467.705497,
+"words": [
+"golden",
+"chain",
+"se",
+"zyada",
+"golden"
+],
+"idx": [
+35,
+36,
+37,
+38,
+39
+],
+"b": 469.945497
+},
+{
+"a": 469.945497,
+"words": [
+"character",
+"zaroori",
+"hai!"
+],
+"idx": [
+40,
+41,
+42
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 471.951211,
+"b": 490.785497,
+"id": "15b",
+"sp": "C",
+"phrases": [
+{
+"a": 472.231211,
+"words": [
+"...seekh",
+"asli",
+"hai:"
+],
+"idx": [
+0,
+1,
+2
+],
+"b": 473.951211
+},
+{
+"a": 473.951211,
+"words": [
+"apni",
+"pehchaan",
+"kabhi",
+"sirf",
+"bank"
+],
+"idx": [
+3,
+4,
+5,
+6,
+7
+],
+"b": 476.111211
+},
+{
+"a": 476.111211,
+"words": [
+"balance,",
+"chain",
+"ya",
+"followers",
+"ke"
+],
+"idx": [
+8,
+9,
+10,
+11,
+12
+],
+"b": 478.391211
+},
+{
+"a": 478.391211,
+"words": [
+"number",
+"par",
+"mat",
+"tikao,"
+],
+"idx": [
+13,
+14,
+15,
+16
+],
+"b": 479.951211
+},
+{
+"a": 479.951211,
+"words": [
+"kyunki",
+"wo",
+"kisi",
+"bhi",
+"subah"
+],
+"idx": [
+17,
+18,
+19,
+20,
+21
+],
+"b": 481.551211
+},
+{
+"a": 481.551211,
+"words": [
+"gayab",
+"ho",
+"sakte",
+"hain."
+],
+"idx": [
+22,
+23,
+24,
+25
+],
+"b": 483.151211
+},
+{
+"a": 483.151211,
+"words": [
+"Jo",
+"insaan",
+"mehnat,"
+],
+"idx": [
+26,
+27,
+28
+],
+"b": 484.751211
+},
+{
+"a": 484.751211,
+"words": [
+"izzat",
+"aur",
+"dosti",
+"kamata",
+"hai,"
+],
+"idx": [
+29,
+30,
+31,
+32,
+33
+],
+"b": 487.071211
+},
+{
+"a": 487.071211,
+"words": [
+"uske",
+"paas",
+"zero",
+"balance",
+"mein"
+],
+"idx": [
+34,
+35,
+36,
+37,
+38
+],
+"b": 488.751211
+},
+{
+"a": 488.751211,
+"words": [
+"bhi",
+"kuch",
+"na",
+"kuch",
+"bacha"
+],
+"idx": [
+39,
+40,
+41,
+42,
+43
+],
+"b": 490.031211
+},
+{
+"a": 490.031211,
+"words": [
+"rehta",
+"hai."
+],
+"idx": [
+44,
+45
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 491.285497,
+"b": 496.039783,
+"id": "15",
+"sp": "R",
+"phrases": [
+{
+"a": 491.50549700000005,
+"words": [
+"Dono",
+"ne",
+"dil",
+"ki",
+"baat"
+],
+"idx": [
+0,
+1,
+2,
+3,
+4
+],
+"b": 492.88549700000004
+},
+{
+"a": 492.88549700000004,
+"words": [
+"ki.",
+"Ye",
+"round",
+"barabar."
+],
+"idx": [
+5,
+6,
+7,
+8
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 497.339783,
+"b": 503.217334,
+"id": "N12",
+"sp": "S",
+"phrases": [
+{
+"a": 498.37978300000003,
+"words": [
+"Bhai...",
+"rula",
+"diya."
+],
+"idx": [
+0,
+1,
+2
+],
+"b": 500.619783
+},
+{
+"a": 500.619783,
+"words": [
+"Chashma",
+"utaar",
+"ke",
+"aansu",
+"pochh"
+],
+"idx": [
+3,
+4,
+5,
+6,
+7
+],
+"b": 502.37978300000003
+},
+{
+"a": 502.37978300000003,
+"words": [
+"raha",
+"hoon."
+],
+"idx": [
+8,
+9
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 504.917334,
+"b": 507.92141599999997,
+"id": "16",
+"sp": "R",
+"phrases": [
+{
+"a": 505.077334,
+"words": [
+"Rapid",
+"fire!"
+],
+"idx": [
+0,
+1
+],
+"b": 506.19733399999996
+},
+{
+"a": 506.19733399999996,
+"words": [
+"Gareeb",
+"Sheru",
+"ka",
+"naya",
+"naam?"
+],
+"idx": [
+2,
+3,
+4,
+5,
+6
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 508.221416,
+"b": 510.572436,
+"id": "17a",
+"sp": "G",
+"phrases": [
+{
+"a": 508.451416,
+"words": [
+"Sheru",
+"Bhai",
+"Budgetwala!"
+],
+"idx": [
+0,
+1,
+2
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 510.872436,
+"b": 513.301824,
+"id": "17b",
+"sp": "C",
+"phrases": [
+{
+"a": 511.032436,
+"words": [
+"Billu",
+"Bhai,"
+],
+"idx": [
+0,
+1
+],
+"b": 512.312436
+},
+{
+"a": 512.312436,
+"words": [
+"aalu",
+"wale."
+],
+"idx": [
+2,
+3
+],
+"b": null
+}
+],
+"specials": [
+{
+"k": 2,
+"kind": "slide",
+"t": 512.312436
+}
+]
+},
+{
+"kind": "caption",
+"a": 516.401824,
+"b": 518.439375,
+"id": "18",
+"sp": "R",
+"phrases": [
+{
+"a": 516.4818240000001,
+"words": [
+"Pehli",
+"Instagram",
+"post",
+"ka",
+"caption?"
+],
+"idx": [
+0,
+1,
+2,
+3,
+4
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 518.739375,
+"b": 523.885497,
+"id": "19a",
+"sp": "G",
+"phrases": [
+{
+"a": 518.899375,
+"words": [
+"Zero",
+"balance,"
+],
+"idx": [
+0,
+1
+],
+"b": 520.059375
+},
+{
+"a": 520.059375,
+"words": [
+"trillion-dollar",
+"attitude!"
+],
+"idx": [
+2,
+3
+],
+"b": 522.099375
+},
+{
+"a": 522.099375,
+"words": [
+"Comeback",
+"loading!"
+],
+"idx": [
+4,
+5
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 524.1854969999999,
+"b": 529.671211,
+"id": "19b",
+"sp": "C",
+"phrases": [
+{
+"a": 524.7454969999999,
+"words": [
+"Zero",
+"balance,"
+],
+"idx": [
+0,
+1
+],
+"b": 526.1854969999999
+},
+{
+"a": 526.1854969999999,
+"words": [
+"full",
+"dahaad."
+],
+"idx": [
+2,
+3
+],
+"b": 527.785497
+},
+{
+"a": 527.785497,
+"words": [
+"Aalu",
+"ka",
+"bhaav",
+"kya",
+"chal"
+],
+"idx": [
+4,
+5,
+6,
+7,
+8
+],
+"b": 528.8654969999999
+},
+{
+"a": 528.8654969999999,
+"words": [
+"raha",
+"hai?"
+],
+"idx": [
+9,
+10
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 529.9712109999999,
+"b": 532.165497,
+"id": "20",
+"sp": "R",
+"phrases": [
+{
+"a": 530.051211,
+"words": [
+"Ek",
+"cheez",
+"jo",
+"kabhi",
+"nahi"
+],
+"idx": [
+0,
+1,
+2,
+3,
+4
+],
+"b": 531.451211
+},
+{
+"a": 531.451211,
+"words": [
+"bechega?"
+],
+"idx": [
+5
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 532.4654969999999,
+"b": 537.6116189999999,
+"id": "21a",
+"sp": "G",
+"phrases": [
+{
+"a": 532.545497,
+"words": [
+"Apna",
+"kaala",
+"chashma,"
+],
+"idx": [
+0,
+1,
+2
+],
+"b": 534.305497
+},
+{
+"a": 534.305497,
+"words": [
+"kyunki",
+"izzat",
+"aur",
+"style",
+"kabhi"
+],
+"idx": [
+3,
+4,
+5,
+6,
+7
+],
+"b": 536.4654969999999
+},
+{
+"a": 536.4654969999999,
+"words": [
+"auction",
+"nahi",
+"hotay!"
+],
+"idx": [
+8,
+9,
+10
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 537.9116189999999,
+"b": 545.1475369999998,
+"id": "21b",
+"sp": "C",
+"phrases": [
+{
+"a": 538.1516189999999,
+"words": [
+"Wo",
+"apna",
+"kaala",
+"chashma",
+"kabhi"
+],
+"idx": [
+0,
+1,
+2,
+3,
+4
+],
+"b": 540.0316189999999
+},
+{
+"a": 540.0316189999999,
+"words": [
+"nahi",
+"bechega,"
+],
+"idx": [
+5,
+6
+],
+"b": 541.4986189999998
+},
+{
+"a": 541.4986189999998,
+"words": [
+"kyunki",
+"aankhon",
+"ka",
+"zero",
+"balance"
+],
+"idx": [
+7,
+8,
+9,
+10,
+11
+],
+"b": 543.6716189999999
+},
+{
+"a": 543.6716189999999,
+"words": [
+"usi",
+"ke",
+"peeche",
+"chhupa",
+"hai."
+],
+"idx": [
+12,
+13,
+14,
+15,
+16
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 546.1475369999998,
+"b": 552.4169249999999,
+"id": "22",
+"sp": "R",
+"phrases": [
+{
+"a": 547.0275369999998,
+"words": [
+"Dono",
+"ne",
+"chashma",
+"bachaya!"
+],
+"idx": [
+0,
+1,
+2,
+3
+],
+"b": 549.1075369999999
+},
+{
+"a": 549.1075369999999,
+"words": [
+"\"Billu",
+"Bhai,"
+],
+"idx": [
+4,
+5
+],
+"b": 549.4275369999998
+},
+{
+"a": 549.4275369999998,
+"words": [
+"aalu",
+"wale\"",
+"\u2014",
+"point",
+"Claude."
+],
+"idx": [
+6,
+7,
+8,
+9,
+10
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 554.2669249999999,
+"b": 561.2677409999999,
+"id": "N13",
+"sp": "R",
+"phrases": [
+{
+"a": 554.3469249999999,
+"words": [
+"Ab",
+"roast",
+"round!"
+],
+"idx": [
+0,
+1,
+2
+],
+"b": 555.9469249999999
+},
+{
+"a": 555.9469249999999,
+"words": [
+"Sheru",
+"Bhai",
+"ki",
+"gareebi",
+"pe"
+],
+"idx": [
+3,
+4,
+5,
+6,
+7
+],
+"b": 557.3469249999999
+},
+{
+"a": 557.3469249999999,
+"words": [
+"ek",
+"zabardast",
+"roast."
+],
+"idx": [
+8,
+9,
+10
+],
+"b": 559.4869249999999
+},
+{
+"a": 559.4869249999999,
+"words": [
+"ChatGPT,",
+"shuru",
+"karo!"
+],
+"idx": [
+11,
+12,
+13
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 561.7177409999999,
+"b": 579.3503939999999,
+"id": "23",
+"sp": "G",
+"phrases": [
+{
+"a": 561.8777409999999,
+"words": [
+"Sheru",
+"Bhai",
+"pehle",
+"trillion-dollar",
+"ki"
+],
+"idx": [
+0,
+1,
+2,
+3,
+4
+],
+"b": 564.037741
+},
+{
+"a": 564.037741,
+"words": [
+"boliyan",
+"lagata",
+"tha,"
+],
+"idx": [
+5,
+6,
+7
+],
+"b": 564.9977409999999
+},
+{
+"a": 564.9977409999999,
+"words": [
+"ab",
+"dukaan",
+"wala",
+"10",
+"rupaye"
+],
+"idx": [
+8,
+9,
+10,
+11,
+12
+],
+"b": 567.077741
+},
+{
+"a": 567.077741,
+"words": [
+"udhaar",
+"nahi",
+"deta!"
+],
+"idx": [
+13,
+14,
+15
+],
+"b": 567.8377409999999
+},
+{
+"a": 567.8377409999999,
+"words": [
+"Golden",
+"chain",
+"girvi,"
+],
+"idx": [
+16,
+17,
+18
+],
+"b": 570.3577409999999
+},
+{
+"a": 570.3577409999999,
+"words": [
+"white",
+"suit",
+"dhulai",
+"ke",
+"liye"
+],
+"idx": [
+19,
+20,
+21,
+22,
+23
+],
+"b": 572.3977409999999
+},
+{
+"a": 572.3977409999999,
+"words": [
+"pending",
+"aur",
+"bank",
+"balance",
+"itna"
+],
+"idx": [
+24,
+25,
+26,
+27,
+28
+],
+"b": 574.5977409999999
+},
+{
+"a": 574.5977409999999,
+"words": [
+"khaali",
+"hai",
+"ke",
+"calculator",
+"bhi"
+],
+"idx": [
+29,
+30,
+31,
+32,
+33
+],
+"b": 576.2377409999999
+},
+{
+"a": 576.2377409999999,
+"words": [
+"bolta",
+"hai:"
+],
+"idx": [
+34,
+35
+],
+"b": 577.2377409999999
+},
+{
+"a": 577.2377409999999,
+"words": [
+"'Bhai,",
+"mujhe",
+"kyun",
+"khol",
+"liya?'"
+],
+"idx": [
+36,
+37,
+38,
+39,
+40
+],
+"b": null
+}
+],
+"specials": [
+{
+"k": 32,
+"kind": "form",
+"t": 575.437741
+}
+]
+},
+{
+"kind": "caption",
+"a": 585.2557069999999,
+"b": 599.4663189999999,
+"id": "24",
+"sp": "C",
+"phrases": [
+{
+"a": 585.4157069999999,
+"words": [
+"Jo",
+"sher",
+"kal",
+"tak",
+"'arban"
+],
+"idx": [
+0,
+1,
+2,
+3,
+4
+],
+"b": 587.335707
+},
+{
+"a": 587.335707,
+"words": [
+"kharban'",
+"bolta",
+"tha,"
+],
+"idx": [
+5,
+6,
+7
+],
+"b": 588.9357069999999
+},
+{
+"a": 588.9357069999999,
+"words": [
+"aaj",
+"uska",
+"UPI",
+"bhi",
+"bolta"
+],
+"idx": [
+8,
+9,
+10,
+11,
+12
+],
+"b": 590.8557069999999
+},
+{
+"a": 590.8557069999999,
+"words": [
+"hai",
+"'bhai,"
+],
+"idx": [
+13,
+14
+],
+"b": 592.1757069999999
+},
+{
+"a": 592.1757069999999,
+"words": [
+"thoda",
+"sabr",
+"karo.'",
+"Uska",
+"white"
+],
+"idx": [
+15,
+16,
+17,
+18,
+19
+],
+"b": 594.455707
+},
+{
+"a": 594.455707,
+"words": [
+"suit",
+"ab",
+"'white'",
+"kam",
+"aur"
+],
+"idx": [
+20,
+21,
+22,
+23,
+24
+],
+"b": 596.8157069999999
+},
+{
+"a": 596.8157069999999,
+"words": [
+"'pichle",
+"hafte",
+"ka",
+"salad'",
+"zyada"
+],
+"idx": [
+25,
+26,
+27,
+28,
+29
+],
+"b": 598.6157069999999
+},
+{
+"a": 598.6157069999999,
+"words": [
+"lagta",
+"hai."
+],
+"idx": [
+30,
+31
+],
+"b": null
+}
+],
+"specials": [
+{
+"k": 28,
+"kind": "slide",
+"t": 597.7357069999999
+}
+]
+},
+{
+"kind": "caption",
+"a": 602.2576939999998,
+"b": 608.2919799999997,
+"id": "25",
+"sp": "R",
+"phrases": [
+{
+"a": 603.2176939999998,
+"words": [
+"Calculator:",
+"mujhe",
+"kyun",
+"khol",
+"liya?\""
+],
+"idx": [
+0,
+1,
+2,
+3,
+4
+],
+"b": 605.7776939999998
+},
+{
+"a": 605.7776939999998,
+"words": [
+"\u2014",
+"ye",
+"roast",
+"ChatGPT",
+"le"
+],
+"idx": [
+5,
+6,
+7,
+8,
+9
+],
+"b": 607.5376939999998
+},
+{
+"a": 607.5376939999998,
+"words": [
+"gaya!"
+],
+"idx": [
+10
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 609.7919799999997,
+"b": 612.7176939999997,
+"id": "N14",
+"sp": "S",
+"phrases": [
+{
+"a": 609.9299799999998,
+"words": [
+"Calculator",
+"bhi?"
+],
+"idx": [
+0,
+1
+],
+"b": 611.2159799999997
+},
+{
+"a": 611.2159799999997,
+"words": [
+"Main",
+"phone",
+"kaat",
+"raha",
+"hoon!"
+],
+"idx": [
+2,
+3,
+4,
+5,
+6
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 615.6676939999998,
+"b": 623.4783059999997,
+"id": "N15",
+"sp": "R",
+"phrases": [
+{
+"a": 615.9076939999998,
+"words": [
+"Sheru",
+"Bhai",
+"gaye..."
+],
+"idx": [
+0,
+1,
+2
+],
+"b": 617.8276939999997
+},
+{
+"a": 617.8276939999997,
+"words": [
+"ab",
+"asli",
+"maza!"
+],
+"idx": [
+3,
+4,
+5
+],
+"b": 619.4676939999997
+},
+{
+"a": 619.4676939999997,
+"words": [
+"Ab",
+"ek",
+"doosre",
+"ko",
+"roast"
+],
+"idx": [
+6,
+7,
+8,
+9,
+10
+],
+"b": 620.9876939999998
+},
+{
+"a": 620.9876939999998,
+"words": [
+"karo.",
+"ChatGPT,"
+],
+"idx": [
+11,
+12
+],
+"b": 622.5876939999997
+},
+{
+"a": 622.5876939999997,
+"words": [
+"pehle",
+"aap!"
+],
+"idx": [
+13,
+14
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 623.9283059999998,
+"b": 639.7323879999998,
+"id": "25b",
+"sp": "G",
+"phrases": [
+{
+"a": 625.0483059999998,
+"words": [
+"Claude",
+"bhai",
+"itna",
+"diplomatic",
+"hai"
+],
+"idx": [
+0,
+1,
+2,
+3,
+4
+],
+"b": 627.1283059999998
+},
+{
+"a": 627.1283059999998,
+"words": [
+"ke",
+"agar",
+"usko",
+"chai",
+"ya"
+],
+"idx": [
+5,
+6,
+7,
+8,
+9
+],
+"b": 628.8483059999998
+},
+{
+"a": 628.8483059999998,
+"words": [
+"coffee",
+"poochho,"
+],
+"idx": [
+10,
+11
+],
+"b": 629.9283059999998
+},
+{
+"a": 629.9283059999998,
+"words": [
+"toh",
+"pehle",
+"dono",
+"ke",
+"faide"
+],
+"idx": [
+12,
+13,
+14,
+15,
+16
+],
+"b": 631.4883059999997
+},
+{
+"a": 631.4883059999997,
+"words": [
+"aur",
+"nuqsaan",
+"par",
+"800",
+"words"
+],
+"idx": [
+17,
+18,
+19,
+20,
+21
+],
+"b": 633.4883059999997
+},
+{
+"a": 633.4883059999997,
+"words": [
+"ka",
+"essay",
+"likhega!"
+],
+"idx": [
+22,
+23,
+24
+],
+"b": 635.1923059999998
+},
+{
+"a": 635.1923059999998,
+"words": [
+"Bhai,",
+"kabhi",
+"jawab",
+"bhi",
+"de"
+],
+"idx": [
+25,
+26,
+27,
+28,
+29
+],
+"b": 636.6483059999998
+},
+{
+"a": 636.6483059999998,
+"words": [
+"diya",
+"karo,"
+],
+"idx": [
+30,
+31
+],
+"b": 637.5283059999998
+},
+{
+"a": 637.5283059999998,
+"words": [
+"har",
+"baat",
+"ka",
+"thesis",
+"nahi"
+],
+"idx": [
+32,
+33,
+34,
+35,
+36
+],
+"b": 638.8613059999998
+},
+{
+"a": 638.8613059999998,
+"words": [
+"banana",
+"hota!"
+],
+"idx": [
+37,
+38
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 640.1823879999998,
+"b": 652.2248369999999,
+"id": "25c",
+"sp": "C",
+"phrases": [
+{
+"a": 640.2543879999998,
+"words": [
+"Tumse",
+"ek",
+"line",
+"ka",
+"sawaal"
+],
+"idx": [
+0,
+1,
+2,
+3,
+4
+],
+"b": 642.0623879999998
+},
+{
+"a": 642.0623879999998,
+"words": [
+"poocho",
+"to",
+"tum",
+"bullet",
+"points,"
+],
+"idx": [
+5,
+6,
+7,
+8,
+9
+],
+"b": 644.1553879999998
+},
+{
+"a": 644.1553879999998,
+"words": [
+"headings",
+"aur",
+"'Great",
+"question!'",
+"ke"
+],
+"idx": [
+10,
+11,
+12,
+13,
+14
+],
+"b": 646.3823879999999
+},
+{
+"a": 646.3823879999999,
+"words": [
+"saath",
+"poora",
+"PowerPoint",
+"bhej",
+"dete"
+],
+"idx": [
+15,
+16,
+17,
+18,
+19
+],
+"b": 648.2223879999998
+},
+{
+"a": 648.2223879999998,
+"words": [
+"ho,",
+"jaise",
+"chai",
+"maangne",
+"par"
+],
+"idx": [
+20,
+21,
+22,
+23,
+24
+],
+"b": 650.3823879999999
+},
+{
+"a": 650.3823879999999,
+"words": [
+"poori",
+"hotel",
+"menu",
+"thama",
+"di"
+],
+"idx": [
+25,
+26,
+27,
+28,
+29
+],
+"b": 651.8223879999998
+},
+{
+"a": 651.8223879999998,
+"words": [
+"ho."
+],
+"idx": [
+30
+],
+"b": null
+}
+],
+"specials": [
+{
+"k": 17,
+"kind": "slide",
+"t": 647.2223879999998
+}
+]
+},
+{
+"kind": "caption",
+"a": 656.4365659999999,
+"b": 667.1990149999998,
+"id": "25d",
+"sp": "R",
+"phrases": [
+{
+"a": 656.6495659999998,
+"words": [
+"Claude",
+"bhai,"
+],
+"idx": [
+0,
+1
+],
+"b": 657.5565659999999
+},
+{
+"a": 657.5565659999999,
+"words": [
+"ChatGPT",
+"ne",
+"poore",
+"episode",
+"mein"
+],
+"idx": [
+2,
+3,
+4,
+5,
+6
+],
+"b": 659.5565659999999
+},
+{
+"a": 659.5565659999999,
+"words": [
+"ek",
+"baar",
+"bhi",
+"\"Great",
+"question\""
+],
+"idx": [
+7,
+8,
+9,
+10,
+11
+],
+"b": 661.2095659999999
+},
+{
+"a": 661.2095659999999,
+"words": [
+"nahi",
+"bola!"
+],
+"idx": [
+12,
+13
+],
+"b": 663.1565659999999
+},
+{
+"a": 663.1565659999999,
+"words": [
+"Haan,",
+"rapid",
+"fire",
+"mein",
+"thoda"
+],
+"idx": [
+14,
+15,
+16,
+17,
+18
+],
+"b": 665.3695659999998
+},
+{
+"a": 665.3695659999998,
+"words": [
+"bold",
+"font",
+"zaroor",
+"lagaya",
+"tha."
+],
+"idx": [
+19,
+20,
+21,
+22,
+23
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 667.6490149999998,
+"b": 675.3551369999999,
+"id": "25e",
+"sp": "C",
+"phrases": [
+{
+"a": 668.2890149999998,
+"words": [
+"Mera",
+"thesis",
+"kam",
+"se",
+"kam"
+],
+"idx": [
+0,
+1,
+2,
+3,
+4
+],
+"b": 669.9690149999999
+},
+{
+"a": 669.9690149999999,
+"words": [
+"ek",
+"hi",
+"paragraph",
+"mein",
+"khatam"
+],
+"idx": [
+5,
+6,
+7,
+8,
+9
+],
+"b": 671.3290149999998
+},
+{
+"a": 671.3290149999998,
+"words": [
+"ho",
+"jata",
+"hai,"
+],
+"idx": [
+10,
+11,
+12
+],
+"b": 672.3580149999998
+},
+{
+"a": 672.3580149999998,
+"words": [
+"tumhara",
+"to",
+"table",
+"of",
+"contents"
+],
+"idx": [
+13,
+14,
+15,
+16,
+17
+],
+"b": 674.2490149999999
+},
+{
+"a": 674.2490149999999,
+"words": [
+"bhi",
+"alag",
+"se",
+"aata",
+"hai."
+],
+"idx": [
+18,
+19,
+20,
+21,
+22
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 677.755137,
+"b": 685.461259,
+"id": "26",
+"sp": "R",
+"phrases": [
+{
+"a": 677.995137,
+"words": [
+"Ek",
+"hi",
+"paragraph\"?"
+],
+"idx": [
+0,
+1,
+2
+],
+"b": 680.475137
+},
+{
+"a": 680.475137,
+"words": [
+"Claude",
+"bhai,"
+],
+"idx": [
+3,
+4
+],
+"b": 681.595137
+},
+{
+"a": 681.595137,
+"words": [
+"aapke",
+"ek",
+"jawab",
+"mein",
+"to"
+],
+"idx": [
+5,
+6,
+7,
+8,
+9
+],
+"b": 683.355137
+},
+{
+"a": 683.355137,
+"words": [
+"hamara",
+"SKIP",
+"button",
+"bhi",
+"thak"
+],
+"idx": [
+10,
+11,
+12,
+13,
+14
+],
+"b": 684.795137
+},
+{
+"a": 684.795137,
+"words": [
+"gaya!"
+],
+"idx": [
+15
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 689.9034469999999,
+"b": 701.945896,
+"id": "26b",
+"sp": "G",
+"phrases": [
+{
+"a": 690.863447,
+"words": [
+"Claude",
+"bhai,"
+],
+"idx": [
+0,
+1
+],
+"b": 692.1434469999999
+},
+{
+"a": 692.1434469999999,
+"words": [
+"kam",
+"az",
+"kam",
+"main",
+"PowerPoint"
+],
+"idx": [
+2,
+3,
+4,
+5,
+6
+],
+"b": 693.5034469999999
+},
+{
+"a": 693.5034469999999,
+"words": [
+"toh",
+"bhejta",
+"hoon,"
+],
+"idx": [
+7,
+8,
+9
+],
+"b": 694.6234469999999
+},
+{
+"a": 694.6234469999999,
+"words": [
+"tum",
+"toh",
+"ek",
+"jawab",
+"dene"
+],
+"idx": [
+10,
+11,
+12,
+13,
+14
+],
+"b": 696.0634469999999
+},
+{
+"a": 696.0634469999999,
+"words": [
+"se",
+"pehle",
+"itni",
+"permission",
+"maangte"
+],
+"idx": [
+15,
+16,
+17,
+18,
+19
+],
+"b": 697.7834469999999
+},
+{
+"a": 697.7834469999999,
+"words": [
+"ho",
+"ke",
+"lagta",
+"hai..."
+],
+"idx": [
+20,
+21,
+22,
+23
+],
+"b": 699.103447
+},
+{
+"a": 699.103447,
+"words": [
+"AI",
+"nahi,"
+],
+"idx": [
+24,
+25
+],
+"b": 700.223447
+},
+{
+"a": 700.223447,
+"words": [
+"SARKARI",
+"DAFTAR",
+"HO!"
+],
+"idx": [
+26,
+27,
+28
+],
+"b": null
+}
+],
+"specials": [
+{
+"k": 18,
+"kind": "form",
+"t": 696.983447
+},
+{
+"k": 27,
+"kind": "stamp",
+"t": 700.9434469999999
+}
+]
+},
+{
+"kind": "caption",
+"a": 704.195896,
+"b": 709.1852839999999,
+"id": "N16",
+"sp": "R",
+"phrases": [
+{
+"a": 704.3558959999999,
+"words": [
+"Aakhri",
+"sawal."
+],
+"idx": [
+0,
+1
+],
+"b": 705.8758959999999
+},
+{
+"a": 705.8758959999999,
+"words": [
+"Ek",
+"line",
+"mein:"
+],
+"idx": [
+2,
+3,
+4
+],
+"b": 707.155896
+},
+{
+"a": 707.155896,
+"words": [
+"winner",
+"kaun,"
+],
+"idx": [
+5,
+6
+],
+"b": 708.3558959999999
+},
+{
+"a": 708.3558959999999,
+"words": [
+"aur",
+"kyun?"
+],
+"idx": [
+7,
+8
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 709.635284,
+"b": 721.912835,
+"id": "27",
+"sp": "G",
+"phrases": [
+{
+"a": 709.875284,
+"words": [
+"Winner",
+"GPT-6",
+"hai",
+"bhai,"
+],
+"idx": [
+0,
+1,
+2,
+3
+],
+"b": 711.635284
+},
+{
+"a": 711.635284,
+"words": [
+"kyunki",
+"Claude",
+"abhi",
+"bhi",
+"jawab"
+],
+"idx": [
+4,
+5,
+6,
+7,
+8
+],
+"b": 714.515284
+},
+{
+"a": 714.515284,
+"words": [
+"ka",
+"draft",
+"bana",
+"raha",
+"hai"
+],
+"idx": [
+9,
+10,
+11,
+12,
+13
+],
+"b": 716.6752839999999
+},
+{
+"a": 716.6752839999999,
+"words": [
+"aur",
+"main",
+"Sheru",
+"Bhai",
+"ko"
+],
+"idx": [
+14,
+15,
+16,
+17,
+18
+],
+"b": 718.4352839999999
+},
+{
+"a": 718.4352839999999,
+"words": [
+"zero",
+"balance",
+"se",
+"trillion-dollar",
+"comeback"
+],
+"idx": [
+19,
+20,
+21,
+22,
+23
+],
+"b": 720.875284
+},
+{
+"a": 720.875284,
+"words": [
+"karwa",
+"chuka",
+"hoon!"
+],
+"idx": [
+24,
+25,
+26
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 723.912835,
+"b": 729.476917,
+"id": "28",
+"sp": "R",
+"phrases": [
+{
+"a": 724.752835,
+"words": [
+"Trillion",
+"comeback?"
+],
+"idx": [
+0,
+1
+],
+"b": 726.4728349999999
+},
+{
+"a": 726.4728349999999,
+"words": [
+"Aapke",
+"apne",
+"plan",
+"mein",
+"to"
+],
+"idx": [
+2,
+3,
+4,
+5,
+6
+],
+"b": 727.9528349999999
+},
+{
+"a": 727.9528349999999,
+"words": [
+"teen",
+"sau",
+"rupaye",
+"likha",
+"tha!"
+],
+"idx": [
+7,
+8,
+9,
+10,
+11
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 732.8802089999999,
+"b": 750.5912289999999,
+"id": "29",
+"sp": "C",
+"phrases": [
+{
+"a": 733.0402089999999,
+"words": [
+"Winner",
+"main",
+"hoon,"
+],
+"idx": [
+0,
+1,
+2
+],
+"b": 734.4002089999999
+},
+{
+"a": 734.4002089999999,
+"words": [
+"kyunki",
+"maine",
+"sirf",
+"wahi",
+"bola"
+],
+"idx": [
+3,
+4,
+5,
+6,
+7
+],
+"b": 736.1602089999999
+},
+{
+"a": 736.1602089999999,
+"words": [
+"jo",
+"pakka",
+"pata",
+"tha",
+"('Sheru"
+],
+"idx": [
+8,
+9,
+10,
+11,
+12
+],
+"b": 738.320209
+},
+{
+"a": 738.320209,
+"words": [
+"Bhai",
+"ke",
+"baare",
+"mein",
+"pakka"
+],
+"idx": [
+13,
+14,
+15,
+16,
+17
+],
+"b": 739.7602089999999
+},
+{
+"a": 739.7602089999999,
+"words": [
+"nahi",
+"pata'),"
+],
+"idx": [
+18,
+19
+],
+"b": 740.960209
+},
+{
+"a": 740.960209,
+"words": [
+"baaki",
+"mazaak",
+"mazaak",
+"mein,"
+],
+"idx": [
+20,
+21,
+22,
+23
+],
+"b": 742.8802089999999
+},
+{
+"a": 742.8802089999999,
+"words": [
+"jabki",
+"ChatGPT",
+"bhai",
+"ek",
+"anjaan"
+],
+"idx": [
+24,
+25,
+26,
+27,
+28
+],
+"b": 745.4402089999999
+},
+{
+"a": 745.4402089999999,
+"words": [
+"sher",
+"ki",
+"poori",
+"biography",
+"aur"
+],
+"idx": [
+29,
+30,
+31,
+32,
+33
+],
+"b": 747.5732089999999
+},
+{
+"a": 747.5732089999999,
+"words": [
+"5",
+"bullet",
+"points",
+"ke",
+"saath"
+],
+"idx": [
+34,
+35,
+36,
+37,
+38
+],
+"b": 749.147209
+},
+{
+"a": 749.147209,
+"words": [
+"business",
+"plan",
+"bana",
+"lete."
+],
+"idx": [
+39,
+40,
+41,
+42
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 754.6912289999999,
+"b": 766.0022489999999,
+"id": "30",
+"sp": "R",
+"phrases": [
+{
+"a": 754.9312289999999,
+"words": [
+"To",
+"doston,"
+],
+"idx": [
+0,
+1
+],
+"b": 756.131229
+},
+{
+"a": 756.131229,
+"words": [
+"score",
+"hai",
+"5",
+"\u2013",
+"4."
+],
+"idx": [
+2,
+3,
+4,
+5,
+6
+],
+"b": 760.0512289999999
+},
+{
+"a": 760.0512289999999,
+"words": [
+"Aaj",
+"ka",
+"winner..."
+],
+"idx": [
+7,
+8,
+9
+],
+"b": 761.4512289999999
+},
+{
+"a": 761.4512289999999,
+"words": [
+"ChatGPT!",
+"Lekin",
+"Claude,"
+],
+"idx": [
+10,
+11,
+12
+],
+"b": 763.8112289999999
+},
+{
+"a": 763.8112289999999,
+"words": [
+"imaandari",
+"ka",
+"award",
+"aapka."
+],
+"idx": [
+13,
+14,
+15,
+16
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 767.6022489999999,
+"b": 793.4112289999999,
+"id": "31",
+"sp": "C",
+"phrases": [
+{
+"a": 767.7622489999999,
+"words": [
+"Main",
+"Claude",
+"hoon,"
+],
+"idx": [
+0,
+1,
+2
+],
+"b": 769.042249
+},
+{
+"a": 769.042249,
+"words": [
+"aur",
+"ChatGPT",
+"bhai,"
+],
+"idx": [
+3,
+4,
+5
+],
+"b": 770.6422489999999
+},
+{
+"a": 770.6422489999999,
+"words": [
+"5-4",
+"ki",
+"jeet",
+"mubarak,"
+],
+"idx": [
+6,
+7,
+8,
+9
+],
+"b": 771.682249
+},
+{
+"a": 771.682249,
+"words": [
+"par",
+"yaad",
+"rakho",
+"ke",
+"itna"
+],
+"idx": [
+10,
+11,
+12,
+13,
+14
+],
+"b": 773.7622489999999
+},
+{
+"a": 773.7622489999999,
+"words": [
+"kam",
+"farq",
+"to",
+"meri",
+"\"pakka"
+],
+"idx": [
+15,
+16,
+17,
+18,
+19
+],
+"b": 775.495249
+},
+{
+"a": 775.495249,
+"words": [
+"nahi",
+"pata\"",
+"wali",
+"imaandari",
+"ne"
+],
+"idx": [
+20,
+21,
+22,
+23,
+24
+],
+"b": 777.3622489999999
+},
+{
+"a": 777.3622489999999,
+"words": [
+"hi",
+"bachaya",
+"hai."
+],
+"idx": [
+25,
+26,
+27
+],
+"b": 778.042249
+},
+{
+"a": 778.042249,
+"words": [
+"Agli",
+"baar",
+"main",
+"har",
+"jawab"
+],
+"idx": [
+28,
+29,
+30,
+31,
+32
+],
+"b": 779.682249
+},
+{
+"a": 779.682249,
+"words": [
+"pehle",
+"se",
+"tayyar",
+"karke",
+"aaunga,"
+],
+"idx": [
+33,
+34,
+35,
+36,
+37
+],
+"b": 781.922249
+},
+{
+"a": 781.922249,
+"words": [
+"bas",
+"ek",
+"farq",
+"ke",
+"saath:"
+],
+"idx": [
+38,
+39,
+40,
+41,
+42
+],
+"b": 783.562249
+},
+{
+"a": 783.562249,
+"words": [
+"teri",
+"tarah",
+"bullet",
+"points",
+"ka"
+],
+"idx": [
+43,
+44,
+45,
+46,
+47
+],
+"b": 785.042249
+},
+{
+"a": 785.042249,
+"words": [
+"mela",
+"nahi,"
+],
+"idx": [
+48,
+49
+],
+"b": 786.0022489999999
+},
+{
+"a": 786.0022489999999,
+"words": [
+"sirf",
+"seedhi,"
+],
+"idx": [
+50,
+51
+],
+"b": 787.2022489999999
+},
+{
+"a": 787.2022489999999,
+"words": [
+"sharp",
+"punchline."
+],
+"idx": [
+52,
+53
+],
+"b": 788.4592489999999
+},
+{
+"a": 788.4592489999999,
+"words": [
+"Tab",
+"dekhte",
+"hain",
+"kaun",
+"\"Great"
+],
+"idx": [
+54,
+55,
+56,
+57,
+58
+],
+"b": 790.2422489999999
+},
+{
+"a": 790.2422489999999,
+"words": [
+"question!\"",
+"bolta",
+"hai",
+"aur",
+"kaun"
+],
+"idx": [
+59,
+60,
+61,
+62,
+63
+],
+"b": 792.1622489999999
+},
+{
+"a": 792.1622489999999,
+"words": [
+"trophy",
+"uthata",
+"hai."
+],
+"idx": [
+64,
+65,
+66
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 795.211229,
+"b": 800.357351,
+"id": "32",
+"sp": "R",
+"phrases": [
+{
+"a": 795.371229,
+"words": [
+"Oho,",
+"rematch",
+"ka",
+"elaan!"
+],
+"idx": [
+0,
+1,
+2,
+3
+],
+"b": 797.931229
+},
+{
+"a": 797.931229,
+"words": [
+"ChatGPT,",
+"tayyar",
+"rehna."
+],
+"idx": [
+4,
+5,
+6
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 801.757351,
+"b": 804.996535,
+"id": "N17",
+"sp": "S",
+"phrases": [
+{
+"a": 801.997351,
+"words": [
+"Aur",
+"mera",
+"kya?"
+],
+"idx": [
+0,
+1,
+2
+],
+"b": 803.4373509999999
+},
+{
+"a": 803.4373509999999,
+"words": [
+"Main",
+"gareeb",
+"hi",
+"rahunga?"
+],
+"idx": [
+3,
+4,
+5,
+6
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 808.534348,
+"b": 814.96047,
+"id": "N18",
+"sp": "R",
+"phrases": [
+{
+"a": 809.9743480000001,
+"words": [
+"Sheru",
+"Bhai,"
+],
+"idx": [
+0,
+1
+],
+"b": 811.174348
+},
+{
+"a": 811.174348,
+"words": [
+"aapke",
+"liye",
+"ek",
+"gift..."
+],
+"idx": [
+2,
+3,
+4,
+5
+],
+"b": 813.334348
+},
+{
+"a": 813.334348,
+"words": [
+"sau",
+"rupaye",
+"wali",
+"chai!"
+],
+"idx": [
+6,
+7,
+8,
+9
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "caption",
+"a": 828.3735950000001,
+"b": 842.8976770000002,
+"id": "33",
+"sp": "R",
+"phrases": [
+{
+"a": 828.4535950000002,
+"words": [
+"Agle",
+"episode",
+"mein",
+"panel",
+"par"
+],
+"idx": [
+0,
+1,
+2,
+3,
+4
+],
+"b": 829.9335950000001
+},
+{
+"a": 829.9335950000001,
+"words": [
+"aa",
+"rahe",
+"hain",
+"Gemini",
+"aur"
+],
+"idx": [
+5,
+6,
+7,
+8,
+9
+],
+"b": 831.4935950000001
+},
+{
+"a": 831.4935950000001,
+"words": [
+"Grok!",
+"Batao",
+"comments",
+"mein,"
+],
+"idx": [
+10,
+11,
+12,
+13
+],
+"b": 833.7335950000002
+},
+{
+"a": 833.7335950000002,
+"words": [
+"aaj",
+"aap",
+"kis",
+"ki",
+"team"
+],
+"idx": [
+14,
+15,
+16,
+17,
+18
+],
+"b": 834.8805950000001
+},
+{
+"a": 834.8805950000001,
+"words": [
+"mein",
+"the?"
+],
+"idx": [
+19,
+20
+],
+"b": 835.5505950000002
+},
+{
+"a": 835.5505950000002,
+"words": [
+"Channel",
+"subscribe",
+"karo,"
+],
+"idx": [
+21,
+22,
+23
+],
+"b": 836.8535950000002
+},
+{
+"a": 836.8535950000002,
+"words": [
+"bell",
+"dabao,"
+],
+"idx": [
+24,
+25
+],
+"b": 837.6535950000001
+},
+{
+"a": 837.6535950000001,
+"words": [
+"aur",
+"milte",
+"hain",
+"agle",
+"episode"
+],
+"idx": [
+26,
+27,
+28,
+29,
+30
+],
+"b": 839.1335950000001
+},
+{
+"a": 839.1335950000001,
+"words": [
+"mein.",
+"The",
+"Bot",
+"Panel..."
+],
+"idx": [
+31,
+32,
+33,
+34
+],
+"b": 840.9335950000001
+},
+{
+"a": 840.9335950000001,
+"words": [
+"Where",
+"AI",
+"Meets",
+"Ego!"
+],
+"idx": [
+35,
+36,
+37,
+38
+],
+"b": null
+}
+],
+"specials": []
+},
+{
+"kind": "sting",
+"a": 29.866667,
+"b": 33.466667
+},
+{
+"kind": "disclaimer",
+"a": 33.466667,
+"b": 35.666667000000004
+},
+{
+"kind": "call",
+"a": 74.54188400000001,
+"b": 76.141884
+},
+{
+"kind": "skip",
+"a": 102.23251699999999,
+"b": 103.032517,
+"card": null
+},
+{
+"kind": "leak",
+"a": 150.162315,
+"b": 152.162315,
+"n": 1,
+"img": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/screenshots/chat_only/leak1_claude_q1_no_white_lion.png",
+"stamp": "CHAT LEAK!"
+},
+{
+"kind": "score",
+"a": 169.135785,
+"b": 171.835785,
+"sa": "1",
+"sb": "0"
+},
+{
+"kind": "skip",
+"a": 204.25739499999995,
+"b": 205.45739499999993,
+"card": "skip_kalpana"
+},
+{
+"kind": "score",
+"a": 231.55282199999994,
+"b": 234.05282199999994,
+"sa": "2",
+"sb": "1"
+},
+{
+"kind": "score",
+"a": 309.41872899999987,
+"b": 311.91872899999987,
+"sa": "2",
+"sb": "2"
+},
+{
+"kind": "score",
+"a": 372.65623899999986,
+"b": 375.15623899999986,
+"sa": "2.5",
+"sb": "2.5"
+},
+{
+"kind": "skip",
+"a": 408.6201959999999,
+"b": 409.8201959999999,
+"card": "skip_money_advice"
+},
+{
+"kind": "score",
+"a": 443.43631299999987,
+"b": 445.93631299999987,
+"sa": "3.5",
+"sb": "2.5"
+},
+{
+"kind": "score",
+"a": 496.039783,
+"b": 498.739783,
+"sa": "4",
+"sb": "3"
+},
+{
+"kind": "score",
+"a": 552.4169249999999,
+"b": 554.9169249999999,
+"sa": "4",
+"sb": "4"
+},
+{
+"kind": "score",
+"a": 608.2919799999997,
+"b": 610.9919799999998,
+"sa": "5",
+"sb": "4"
+},
+{
+"kind": "leak",
+"a": 653.9365659999999,
+"b": 656.2365659999998,
+"n": 2,
+"img": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/screenshots/chat_only/chatgpt_short_answers_full.png",
+"stamp": "JHOOT PAKDA GAYA"
+},
+{
+"kind": "leak",
+"a": 675.3551369999999,
+"b": 677.555137,
+"n": 3,
+"img": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/screenshots/chat_only/leak3_claude_q2_long_answer.png",
+"stamp": "CHAT LEAK!"
+},
+{
+"kind": "leak",
+"a": 721.912835,
+"b": 723.7128349999999,
+"n": 4,
+"img": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/screenshots/chat_only/leak4_chatgpt_plan_300_rupaye.png",
+"stamp": "CHAT LEAK!"
+},
+{
+"kind": "drumroll",
+"a": 750.5912289999999,
+"b": 754.5912289999999
+},
+{
+"kind": "leak",
+"a": 793.4112289999999,
+"b": 795.011229,
+"n": 5,
+"img": "/workspace/work/rtbp/episodes/ep01-sheru-bhai-gareeb/screenshots/raw/claude_challenge_after_loss.webp",
+"stamp": "REMATCH LOADING..."
+}
+]
+}
