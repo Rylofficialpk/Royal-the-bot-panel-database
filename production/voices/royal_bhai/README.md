@@ -3,3 +3,4 @@ Options 2026-11-28: A = 'Royal Bhai Deep' Ja5MYO47A8HaZgfWrlYh (Royal's samples 
 D = Royal Summi Hindi narrator YZZyEyUWKJqc0PnIiwTf (sent 12:47).
 E/F = Royal Summi Hindi on eleven_v4 (E no tags auto emotion, F with tags). Royal asked for v4 + emotion tags (12:47).
 G = 'Royal Bhai (Spuds Oxley)' NOpBlnGInO9m6vDvFkFC (library voice Spuds Oxley - Grandpa), v4 + tags test (Royal's suggestion 12:56). Pending pick vs Royal Summi Hindi.
+G rejected by Royal (12:57), voice removed from account. Royal Bhai stays Royal Summi Hindi YZZyEyUWKJqc0PnIiwTf.
