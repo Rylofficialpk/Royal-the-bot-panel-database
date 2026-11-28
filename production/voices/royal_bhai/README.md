@@ -1,0 +1,1 @@
+ElevenLabs voice 'Royal Bhai' id 6zk1lwGW9LKvE4TW098g — instant clone of Royal's own voice (his request + consent, 2026-11-28), from 2 voice notes (46s + 101s) in royalframefx Drive. Samples NOT committed (private voice). royal_test.mp3 = test line.
