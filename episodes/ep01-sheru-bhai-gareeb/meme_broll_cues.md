@@ -40,4 +40,4 @@ Server can't download YouTube (403) -> Royal sends clip files.
 Skip: Faisal (Gangs of Wasseypur, big film), political clips (Modi saheb, rajneeti), Moye moye.
 
 ## Sheru voice in B-roll (Royal 2026-11-28)
-At edit time: lay our ElevenLabs Sheru line (production/meme_voices/sheru_FINAL_arban_kharban.mp3) over the Flow B-roll clips as voice-over; lipsync not needed. Duck/mute any Veo voice, keep Veo SFX low under it.
+At edit time: where Sheru speaks on screen, KEEP Flow/Veo voice (Royal liked it 12:31). Elsewhere our Sheru VO (or an ElevenLabs clone of the Veo Sheru voice if Royal OKs).
