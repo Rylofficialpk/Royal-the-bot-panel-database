@@ -38,3 +38,6 @@ Server can't download YouTube (403) -> Royal sends clip files.
 | 9:10 | Closing | TB 2:24 "Lekin ek second" |
 | 9:40 | Verdict / end | SY "Shabash beta" + El Risitas laugh (10_end_laugh_risitas; Khatam bye-bye removed: political) |
 Skip: Faisal (Gangs of Wasseypur, big film), political clips (Modi saheb, rajneeti), Moye moye.
+
+## Sheru voice in B-roll (Royal 2026-11-28)
+At edit time: lay our ElevenLabs Sheru line (production/meme_voices/sheru_FINAL_arban_kharban.mp3) over the Flow B-roll clips as voice-over; lipsync not needed. Duck/mute any Veo voice, keep Veo SFX low under it.
