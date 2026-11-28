@@ -1,0 +1,31 @@
+# Show plan
+
+## Format
+- Long videos (main earner) + Shorts cut from each episode.
+- Host asks the same real questions to each AI in its real app; answers kept word for word with screenshots as proof.
+- Answers turned into a Hindi debate script with commentary; Royal judges and gives the verdict (FAISLA).
+- End: next-episode suspense + subscribe.
+
+## Why it can work
+- Hindi has short AI roast/comedy channels (Glitch Roast 41.1K, Kravexa 20K, Baatwaala 15.8K) but no serious + funny AI debate show with a judge and verdict.
+- English winners have a human host/voice (I Ask AI ~199K subs); fully automated channels stall (Debate By AI ~3K).
+
+## YouTube policy (summary)
+- "Repetitious content" renamed "inauthentic content" (15 Jul 2025). Mass-produced templated content is not monetisable.
+- Real AI answers + human commentary + verdict = transformed content, which is allowed. Label realistic synthetic scenes as altered/synthetic.
+- Reported 2027 YPP thresholds (8,000 watch hours or 20M Shorts views) are from a secondary source, unverified.
+
+## First episode ideas
+1. "AI ek doosre ko roast karo" (funny)
+2. "Kya AI tumhari naukri kha jayega?" (serious)
+3. "Agar AI ek din insaan ban jaye?" (funny + thoughtful)
+
+## Accounts (no passwords stored here)
+- Interview ChatGPT account: royalframefx@gmail.com (free plan, created 2026-11-27). Password is in Royal's Hark vault.
+- YouTube channel Google account: not decided yet.
+
+## Open decisions
+- Google account for the channel
+- First topic
+- Thumbnail template in the maroon/gold theme
+- Video tool
